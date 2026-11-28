@@ -321,6 +321,7 @@ b,strong{font-weight:600}
 .nums .num{font-size:15.5pt;font-weight:700;line-height:1.25;color:var(--ink)}
 .nums .num small{font-size:8.6pt;font-weight:500;color:var(--mut)}
 .nums .upto{font-size:8.6pt;font-weight:600;color:var(--mut);margin-inline-end:1mm}
+.nums .open{font-size:15.5pt;font-weight:700;color:var(--purple);line-height:1.25}
 .nums .lbl{font-size:8.4pt;color:var(--mut);margin-top:1.5mm;line-height:1.6}
 .pillars3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:3.5mm}
 .pillars3 .pillar{border:1px solid var(--line);border-radius:2.5mm;padding:3.8mm 4mm 3.2mm;background:#fff}
@@ -592,6 +593,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
   .nums{padding:28px 30px 24px;gap:22px}
   .nums .num{font-size:28px}
   .nums .num small,.nums .upto{font-size:14px}
+  .nums .open{font-size:28px}
   .nums .lbl{font-size:14px;margin-top:8px}
   .pillars3 .n{font-size:12px}
   .pillars3 .t{font-size:15.5px}
@@ -639,6 +641,33 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
 </style>
 </head>
 <body>
+<!-- PROTECT:START -->
+<style>
+@media screen{
+  body{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none}
+  .wm{position:fixed;inset:0;z-index:90;pointer-events:none;overflow:hidden;
+      display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:170px;align-content:start}
+  .wm span{font-size:19px;font-weight:600;letter-spacing:.02em;color:rgba(150,110,200,.16);
+      transform:rotate(-26deg);transform-origin:center;white-space:nowrap;display:flex;align-items:center;justify-content:center}
+  @media (max-width:860px){.wm{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}.wm span{font-size:15px}}
+}
+@media print{ html{display:none!important} }
+</style>
+<div class="wm" aria-hidden="true"></div>
+<script>
+(function(){
+  var wm=document.querySelector('.wm'); if(wm){for(var i=0;i<60;i++){var d=document.createElement('span');d.textContent='كوكب الجليتر';wm.appendChild(d);}}
+  document.addEventListener('contextmenu',function(e){e.preventDefault();});
+  document.addEventListener('dragstart',function(e){e.preventDefault();});
+  ['copy','cut'].forEach(function(t){document.addEventListener(t,function(e){e.preventDefault();});});
+  document.addEventListener('keydown',function(e){
+    var k=(e.key||'').toLowerCase();
+    if((e.ctrlKey||e.metaKey)&&(k==='p'||k==='s'||k==='u'||k==='c')){e.preventDefault();}
+  });
+  window.print=function(){};
+})();
+</script>
+<!-- PROTECT:END -->
 <div class="progress" id="prog"></div>
 <header class="topbar">
   <div class="b">كوكب الجليتر <i>عرض فني ومالي</i></div>
@@ -653,7 +682,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
   </nav>
   <div class="acts">
     <a class="btn" href="proposal.pdf" download>تحميل PDF</a>
-    <button class="btn pri" type="button" onclick="window.print()">طباعة</button>
+    
   </div>
 </header>
 
@@ -706,12 +735,12 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
   <h3>الأرقام الأساسية</h3>
   <div class="nums rv">
     <div>
-      <div class="num"><span class="count" data-to="4000">4,000</span> <small>جنيه / شهريًا</small></div>
+      <div class="num"><span class="count" data-to="3000">3,000</span> <small>جنيه / شهريًا</small></div>
       <div class="lbl">أتعاب الاستراتيجية التسويقية وإدارة الأداء</div>
     </div>
     <div>
-      <div class="num"><span class="upto">حتى</span> <span class="count" data-to="5000">5,000</span> <small>جنيه / شهريًا</small></div>
-      <div class="lbl">ميزانية إعلانية مبدئية مقترحة، تُدفع للمنصات مباشرة</div>
+      <div class="num"><span class="open">مفتوحة</span></div>
+      <div class="lbl">ميزانية إعلانية تُدفع للمنصات مباشرة على الأتعاب — يُقترح البدء بـ4,000 جنيه شهريًا</div>
     </div>
     <div>
       <div class="num"><span class="count" data-to="15">15</span><small>%</small></div>
@@ -985,9 +1014,9 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
     <div class="inner">
       <div>
         <div class="lbl">أتعاب الاستراتيجية التسويقية وإدارة الأداء</div>
-        <div class="amt"><span class="count" data-to="4000">4,000</span> <span class="cur">جنيه مصري / شهريًا</span></div>
+        <div class="amt"><span class="count" data-to="3000">3,000</span> <span class="cur">جنيه مصري / شهريًا</span></div>
       </div>
-      <div class="cap"><b>نظام شهري قابل للتجديد</b>تُسدد الأتعاب مقدمًا في بداية كل شهر، مقابل خطة وأولويات مستقلة لكل شهر.</div>
+      <div class="cap"><b>نظام شهري قابل للتجديد</b>الشهر الأول: 50% مقدمًا و50% عند تسليم الخطة، ثم الدفع كامل شهريًا.</div>
     </div>
   </div>
 
@@ -1012,13 +1041,13 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
     <tbody>
       <tr>
         <td><b>الأتعاب الشهرية</b><br><span class="small">استراتيجية وإدارة أداء</span></td>
-        <td class="v">4,000 جنيه<small>شهريًا</small></td>
-        <td>تُسدد مقدمًا في بداية كل شهر، وتشمل البنود الموضحة أعلاه.</td>
+        <td class="v">3,000 جنيه<small>شهريًا</small></td>
+        <td>الشهر الأول: 50% مقدمًا و50% عند تسليم الخطة، ثم كاملة مقدمًا كل شهر.</td>
       </tr>
       <tr>
-        <td><b>ميزانية الإعلان</b><br><span class="small">مبدئية مقترحة</span></td>
-        <td class="v">حتى 5,000 جنيه<small>شهريًا</small></td>
-        <td>تُدفع للمنصات الإعلانية مباشرة من العميل، ولا تدخل ضمن الأتعاب. توزيعها يُراجع شهريًا وفق النتائج.</td>
+        <td><b>ميزانية الإعلان</b><br><span class="small">مفتوحة</span></td>
+        <td class="v">مفتوحة<small>تُضاف للأتعاب</small></td>
+        <td>تُدفع للمنصات مباشرة، على الأتعاب. تُحدَّد شهريًا بالاتفاق، ومقترح البدء 4,000 جنيه ثم تُراجع على النتائج.</td>
       </tr>
       <tr>
         <td><b>عمولة Media Buyer</b><br><span class="small">على الأداء</span></td>
@@ -1052,7 +1081,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
   </div>
 
   <div class="banner rv" style="margin-top:auto">
-    <b>ثلاثة بنود منفصلة:</b> الأتعاب الشهرية (4,000 جنيه)، وميزانية الإعلان (حتى 5,000 جنيه تُدفع للمنصات)، وعمولة Media Buyer (15% على المبيعات المؤهَّلة). لا يُضاف أي بند منها إلى الآخر، ويظهر كل منها منفصلًا في أي مستند تعاقدي.
+    <b>ثلاثة بنود منفصلة:</b> الأتعاب (3,000 جنيه)، وميزانية الإعلان (مفتوحة، تُدفع للمنصات على الأتعاب)، وعمولة Media Buyer (15%). تخصيص 4,000 جنيه إعلانات يعني إجمالي 7,000 جنيه شهريًا.
   </div>
 
   <div class="pf"><span class="brandline">Mohammed Essam | Web &amp; Growth</span><span>6</span></div>
@@ -1123,7 +1152,9 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
 
   <ol class="terms rv">
     <li>التعاون بنظام شهري قابل للتجديد.</li>
-    <li>يتم سداد الأتعاب الشهرية مقدمًا في بداية كل شهر.</li>
+    <li>الشهر الأول: 50% من الأتعاب مقدمًا عند بدء العمل، و50% عند تسليم الخطة.</li>
+    <li>من الشهر الثاني: تُسدد الأتعاب كاملة مقدمًا في بداية كل شهر.</li>
+    <li>لا تبدأ الحملات الإعلانية قبل سداد الدفعة المقدمة.</li>
     <li>يتم إعداد خطة وأولويات مستقلة لكل شهر.</li>
     <li>مدة الثلاثة أشهر تقديرية وليست التزامًا تعاقديًا.</li>
     <li>لا يوجد ضمان لمبيعات محددة أو لتصفية كامل المخزون.</li>
