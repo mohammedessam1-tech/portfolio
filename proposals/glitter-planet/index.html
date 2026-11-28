@@ -273,6 +273,9 @@ body{font-family:'IBM Plex Sans Arabic',sans-serif;background:#e9e6ee;color:var(
   .topbar,.progress{display:none}
   .page{margin:0;box-shadow:none;height:297mm;page-break-after:always;break-after:page}
   .page:last-child{page-break-after:auto;break-after:auto}
+  #fees .banner{padding:3mm 4mm;font-size:8pt;line-height:1.6}
+  #fees .grid2{margin-top:3.5mm !important}
+  #fees table.money{margin-top:3.5mm !important}
 }
 .ph{display:flex;justify-content:space-between;align-items:baseline;font-size:8.2pt;color:var(--mut);margin-bottom:8mm}
 .ph .l{font-weight:600;color:var(--ink2)}
@@ -322,6 +325,7 @@ b,strong{font-weight:600}
 .nums .num small{font-size:8.6pt;font-weight:500;color:var(--mut)}
 .nums .upto{font-size:8.6pt;font-weight:600;color:var(--mut);margin-inline-end:1mm}
 .nums .open{font-size:15.5pt;font-weight:700;color:var(--purple);line-height:1.25}
+.nums .num2{margin-top:1.5mm}
 .nums .lbl{font-size:8.4pt;color:var(--mut);margin-top:1.5mm;line-height:1.6}
 .pillars3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:3.5mm}
 .pillars3 .pillar{border:1px solid var(--line);border-radius:2.5mm;padding:3.8mm 4mm 3.2mm;background:#fff}
@@ -386,7 +390,7 @@ ul.bul li::before{content:'';position:absolute;inset-inline-start:0;top:2.1mm;wi
 .rcard ul{margin:0;padding:0;list-style:none}
 .rcard li{font-size:8.4pt;line-height:1.58;padding-inline-start:3.8mm;position:relative;margin-bottom:1.6mm}
 .rcard li::before{content:'';position:absolute;inset-inline-start:0;top:1.95mm;width:1.35mm;height:1.35mm;border-radius:50%;background:var(--purple3)}
-.price-card{background:#171320;color:#fff;border-radius:4mm;padding:7mm 7.5mm 6.5mm;position:relative;overflow:hidden;margin-bottom:4.5mm}
+.price-card{background:#171320;color:#fff;border-radius:4mm;padding:6mm 7.5mm 5.5mm;position:relative;overflow:hidden;margin-bottom:4mm}
 .price-card .glow{position:absolute;inset:0;background:radial-gradient(90% 120% at 92% 0%,rgba(139,95,201,.55),transparent 62%)}
 .price-card .inner{position:relative;z-index:2;display:flex;align-items:flex-end;justify-content:space-between;gap:8mm}
 .price-card .lbl{font-size:8.6pt;letter-spacing:.1em;color:#b9a8d8;margin-bottom:2mm}
@@ -735,7 +739,8 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
   <h3>الأرقام الأساسية</h3>
   <div class="nums rv">
     <div>
-      <div class="num"><span class="count" data-to="3000">3,000</span> <small>جنيه / شهريًا</small></div>
+      <div class="num"><span class="count" data-to="3000">3,000</span> <small>جنيه — الشهر الأول</small></div>
+      <div class="num num2"><span class="count" data-to="4000">4,000</span> <small>جنيه — من الشهر الثاني</small></div>
       <div class="lbl">أتعاب الاستراتيجية التسويقية وإدارة الأداء</div>
     </div>
     <div>
@@ -1014,9 +1019,9 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
     <div class="inner">
       <div>
         <div class="lbl">أتعاب الاستراتيجية التسويقية وإدارة الأداء</div>
-        <div class="amt"><span class="count" data-to="3000">3,000</span> <span class="cur">جنيه مصري / شهريًا</span></div>
+        <div class="amt"><span class="count" data-to="3000">3,000</span> <span class="cur">جنيه مصري / الشهر الأول</span></div>
       </div>
-      <div class="cap"><b>نظام شهري قابل للتجديد</b>الشهر الأول: 50% مقدمًا و50% عند تسليم الخطة، ثم الدفع كامل شهريًا.</div>
+      <div class="cap"><b>شهر تجربة</b>3,000 جنيه في الشهر الأول، ثم 4,000 جنيه شهريًا من الشهر الثاني.</div>
     </div>
   </div>
 
@@ -1041,8 +1046,8 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
     <tbody>
       <tr>
         <td><b>الأتعاب الشهرية</b><br><span class="small">استراتيجية وإدارة أداء</span></td>
-        <td class="v">3,000 جنيه<small>شهريًا</small></td>
-        <td>الشهر الأول: 50% مقدمًا و50% عند تسليم الخطة، ثم كاملة مقدمًا كل شهر.</td>
+        <td class="v">3,000 جنيه<small>الشهر الأول</small></td>
+        <td>شهر تجربة، ثم 4,000 شهريًا. الشهر الأول: 50% مقدمًا و50% عند تسليم الخطة، ثم كاملة شهريًا.</td>
       </tr>
       <tr>
         <td><b>ميزانية الإعلان</b><br><span class="small">مفتوحة</span></td>
@@ -1072,7 +1077,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
     <div>
       <h3 style="font-size:10.4pt;margin-bottom:3mm">إدارة ميزانية الإعلان</h3>
       <ul class="rule-list">
-        <li>العميل يدفع للمنصات الإعلانية مباشرة، والميزانية تبقى تحت سيطرته.</li>
+        <li>العميل يدفع للمنصات مباشرة، وهي تحسم رسومها وضرائبها، فالمتاح للتشغيل أقل من إجمالي المدفوع.</li>
         <li>توزيع الميزانية يُراجع شهريًا وفق نتائج الحملات، ويُقترح تعديله عند الحاجة.</li>
         <li>أي تغيير في حجم الميزانية يتم بعد موافقة العميل.</li>
       </ul>
@@ -1081,7 +1086,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
   </div>
 
   <div class="banner rv" style="margin-top:auto">
-    <b>ثلاثة بنود منفصلة:</b> الأتعاب (3,000 جنيه)، وميزانية الإعلان (مفتوحة، تُدفع للمنصات على الأتعاب)، وعمولة Media Buyer (15%). تخصيص 4,000 جنيه إعلانات يعني إجمالي 7,000 جنيه شهريًا.
+    <b>ثلاثة بنود منفصلة:</b> الأتعاب (3,000 في الشهر الأول ثم 4,000 شهريًا)، وميزانية الإعلان (مفتوحة، تُدفع للمنصات على الأتعاب)، وعمولة Media Buyer (15%).
   </div>
 
   <div class="pf"><span class="brandline">Mohammed Essam | Web &amp; Growth</span><span>6</span></div>
@@ -1152,9 +1157,10 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
 
   <ol class="terms rv">
     <li>التعاون بنظام شهري قابل للتجديد.</li>
+    <li>الأتعاب: 3,000 جنيه في الشهر الأول (شهر تجربة)، ثم 4,000 جنيه شهريًا من الشهر الثاني.</li>
     <li>الشهر الأول: 50% من الأتعاب مقدمًا عند بدء العمل، و50% عند تسليم الخطة.</li>
     <li>من الشهر الثاني: تُسدد الأتعاب كاملة مقدمًا في بداية كل شهر.</li>
-    <li>لا تبدأ الحملات الإعلانية قبل سداد الدفعة المقدمة.</li>
+    <li>تبدأ الحملات الإعلانية بعد اعتماد الخطة وتجهيز المحتوى من جانب العميل (نحو أسبوع للتجهيز).</li>
     <li>يتم إعداد خطة وأولويات مستقلة لكل شهر.</li>
     <li>مدة الثلاثة أشهر تقديرية وليست التزامًا تعاقديًا.</li>
     <li>لا يوجد ضمان لمبيعات محددة أو لتصفية كامل المخزون.</li>
