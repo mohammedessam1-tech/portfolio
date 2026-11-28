@@ -489,6 +489,68 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
 #process .rcard h4{margin:1.2mm 0 2.2mm}
 #process .panel-soft{padding:4.2mm 5.4mm}
 </style>
+<style>
+/* ---------- motion (screen only) ---------- */
+@media screen{
+  html.js .rv{opacity:0;transform:translateY(20px)}
+  html.js .rv.in{opacity:1;transform:none}
+  html.js .rv,.svc,.pillar,.fcol,.rcard,.rcol,.inc,.nums,.stat-band,.panel-soft,.panel-dark,.price-card,.banner,.terms,.check,.money,.free-hero,.free-body,.warn-box,.steps3>div,.facts2>div{
+    transition:opacity .7s cubic-bezier(.22,.7,.25,1),transform .7s cubic-bezier(.22,.7,.25,1),box-shadow .38s ease,border-color .38s ease,background-color .38s ease
+  }
+  .svc:hover,.pillar:hover,.fcol:hover,.rcard:hover,.rcol:hover,.inc:hover,.free-body:hover,.steps3>div:hover,.facts2>div:hover{
+    transform:translateY(-4px);box-shadow:0 18px 36px rgba(60,40,90,.13);border-color:var(--lilac2)
+  }
+  .panel-soft:hover,.banner:hover,.warn-box:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(60,40,90,.09)}
+  .price-card:hover{box-shadow:0 24px 48px rgba(108,63,164,.3)}
+  .free-hero:hover{box-shadow:0 22px 44px rgba(40,25,60,.22)}
+  table.money tbody tr td{transition:background-color .3s ease}
+  table.money tbody tr:hover td{background:#faf7fe}
+  .amt .count,.num .count{font-variant-numeric:tabular-nums}
+  .topbar{transition:transform .32s ease}
+  .topbar.hide{transform:translateY(-100%)}
+  .btn{transition:transform .22s ease,background .22s ease,border-color .22s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn:active{transform:scale(.97)}
+  .nav a{transition:background .2s ease,color .2s ease}
+  html.js .sec-rule{width:0;transition:width .85s cubic-bezier(.22,.7,.25,1)}
+  html.js .sec-rule.in{width:44px}
+  /* cover entrance */
+  @keyframes riseIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+  html.js .cover-top{animation:riseIn .85s .05s both cubic-bezier(.22,.7,.25,1)}
+  html.js .cover-mid h1{animation:riseIn 1s .22s both cubic-bezier(.22,.7,.25,1)}
+  html.js .cover-sub{animation:riseIn .9s .42s both cubic-bezier(.22,.7,.25,1)}
+  html.js .cover-chips{animation:riseIn .9s .56s both cubic-bezier(.22,.7,.25,1)}
+  html.js .cover-foot{animation:riseIn .9s .7s both cubic-bezier(.22,.7,.25,1)}
+  /* slow glitter drift */
+  @keyframes dotDrift{to{background-position:4.6mm 4.6mm}}
+  html.js .cover-dots{animation:dotDrift 32s linear infinite}
+  html.js .closing .dots{animation:dotDrift 38s linear infinite}
+  @keyframes glowPan{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(-5%,3%,0) scale(1.06)}}
+  html.js .cover-glow,html.js .price-card .glow,html.js .closing .glow{animation:glowPan 16s ease-in-out infinite}
+  @keyframes tagFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+  html.js .free-tag{animation:tagFloat 5s ease-in-out infinite}
+  /* back to top */
+  .totop{position:fixed;inset-inline-start:18px;bottom:18px;z-index:110;width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+    background:var(--purple);color:#fff;font-size:18px;line-height:1;display:flex;align-items:center;justify-content:center;
+    box-shadow:0 10px 24px rgba(108,63,164,.4);opacity:0;transform:translateY(12px) scale(.9);pointer-events:none;
+    transition:opacity .35s ease,transform .35s ease,background .2s ease}
+  .totop.show{opacity:1;transform:none;pointer-events:auto}
+  .totop:hover{background:#5b358c}
+}
+@media print{
+  html.js .rv{opacity:1!important;transform:none!important}
+  html.js .sec-rule{width:44px!important}
+  html.js *{animation:none!important;transition:none!important}
+  html.js .cover-top,html.js .cover-mid h1,html.js .cover-sub,html.js .cover-chips,html.js .cover-foot{opacity:1!important;transform:none!important}
+  .totop{display:none!important}
+}
+@media (prefers-reduced-motion:reduce){
+  html.js .rv{opacity:1!important;transform:none!important}
+  html.js .sec-rule{width:44px!important}
+  html.js *{animation:none!important;transition:none!important}
+}
+</style>
+<script>document.documentElement.className+=' js';</script>
 </head>
 <body>
 <div class="progress" id="prog"></div>
@@ -544,41 +606,41 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
 <!-- ============ 2. SUMMARY ============ -->
 <section class="page" id="summary">
   <div class="ph"><span class="l">01 — الملخص التنفيذي</span><span>Glitter Planet</span></div>
-  <h2 class="sec">من منتجات كثيرة إلى نظام تسويقي واضح</h2>
+  <h2 class="sec rv">من منتجات كثيرة إلى نظام تسويقي واضح</h2>
   <div class="sec-rule"></div>
 
   <p class="lead">لدى كوكب الجليتر حاليًا ما يقرب من <b>90 إلى 95 منتجًا</b>، بمواصفات ومتغيرات وكميات متاحة مختلفة. هذا التنوع فرصة بيعية كبيرة، لكنه في الوقت نفسه يجعل تغطية كل المنتجات بالجهد نفسه أمرًا غير عملي.</p>
   <p class="lead">هذا العرض يبني طريقة عمل تحدد <b>أين يذهب الوقت والجهد والميزانية، ولماذا</b> — بدلًا من توزيع الجهد على كل المنتجات بالتساوي، أو الاعتماد على قرارات يومية غير مرتبطة بنتائج فعلية.</p>
 
-  <div class="stat-band">
-    <div class="big"><span dir="ltr">90 – 95</span><small>منتجًا</small></div>
+  <div class="stat-band rv">
+    <div class="big"><span dir="ltr"><span class="count" data-to="90">90</span> – <span class="count" data-to="95">95</span></span><small>منتجًا</small></div>
     <div class="txt">منتجات بمواصفات ومتغيرات وكميات متاحة مختلفة. التعامل معها يحتاج إلى ترتيب أولويات واضح، لأن كل منتج يحتاج رسالة وعرضًا وميزانية إعلانية مختلفة.</div>
   </div>
 
   <h3>الأرقام الأساسية</h3>
-  <div class="nums">
+  <div class="nums rv">
     <div>
-      <div class="num">4,000 <small>جنيه / شهريًا</small></div>
+      <div class="num"><span class="count" data-to="4000">4,000</span> <small>جنيه / شهريًا</small></div>
       <div class="lbl">أتعاب الاستراتيجية التسويقية وإدارة الأداء</div>
     </div>
     <div>
-      <div class="num">5,000 <small>جنيه / شهريًا</small></div>
+      <div class="num"><span class="count" data-to="5000">5,000</span> <small>جنيه / شهريًا</small></div>
       <div class="lbl">ميزانية إعلانية مبدئية مقترحة، تُدفع للمنصات مباشرة</div>
     </div>
     <div>
-      <div class="num">15<small>%</small></div>
+      <div class="num"><span class="count" data-to="15">15</span><small>%</small></div>
       <div class="lbl">عمولة Media Buyer على المبيعات المؤهَّلة، منفصلة عن الأتعاب</div>
     </div>
   </div>
 
   <h3 style="margin-top:7mm">محاور الاستراتيجية</h3>
   <div class="pillars3">
-    <div class="pillar"><div class="n">01</div><div class="t">ترتيب أولوية المنتجات</div><div class="d">تحديد المنتجات التي تبدأ بها الحملات، بناءً على الطلب والكمية المتاحة والفرصة البيعية.</div></div>
-    <div class="pillar"><div class="n">02</div><div class="t">توفر المخزون</div><div class="d">ربط الترويج بالكميات المتاحة فعليًا، حتى لا يوجَّه الإعلان إلى منتج ناقص أو منتهٍ.</div></div>
-    <div class="pillar"><div class="n">03</div><div class="t">الطلب والفرصة البيعية</div><div class="d">قراءة ما يطلبه العميل فعلًا، وأي الفئات والمنتجات لديها قابلية أعلى للبيع.</div></div>
-    <div class="pillar"><div class="n">04</div><div class="t">الفرص الترويجية</div><div class="d">اختيار العروض والخصومات والباقات والمناسبات المناسبة لكل مجموعة منتجات.</div></div>
-    <div class="pillar"><div class="n">05</div><div class="t">أداء الإعلانات</div><div class="d">مراجعة نتائج الحملات وتحويل أرقامها إلى قرارات واضحة للشهر التالي.</div></div>
-    <div class="pillar"><div class="n">06</div><div class="t">التحليل الشهري</div><div class="d">مراجعة دورية للأداء والمخزون، تُبنى عليها خطة الشهر التالي وأولوياته.</div></div>
+    <div class="pillar rv"><div class="n">01</div><div class="t">ترتيب أولوية المنتجات</div><div class="d">تحديد المنتجات التي تبدأ بها الحملات، بناءً على الطلب والكمية المتاحة والفرصة البيعية.</div></div>
+    <div class="pillar rv"><div class="n">02</div><div class="t">توفر المخزون</div><div class="d">ربط الترويج بالكميات المتاحة فعليًا، حتى لا يوجَّه الإعلان إلى منتج ناقص أو منتهٍ.</div></div>
+    <div class="pillar rv"><div class="n">03</div><div class="t">الطلب والفرصة البيعية</div><div class="d">قراءة ما يطلبه العميل فعلًا، وأي الفئات والمنتجات لديها قابلية أعلى للبيع.</div></div>
+    <div class="pillar rv"><div class="n">04</div><div class="t">الفرص الترويجية</div><div class="d">اختيار العروض والخصومات والباقات والمناسبات المناسبة لكل مجموعة منتجات.</div></div>
+    <div class="pillar rv"><div class="n">05</div><div class="t">أداء الإعلانات</div><div class="d">مراجعة نتائج الحملات وتحويل أرقامها إلى قرارات واضحة للشهر التالي.</div></div>
+    <div class="pillar rv"><div class="n">06</div><div class="t">التحليل الشهري</div><div class="d">مراجعة دورية للأداء والمخزون، تُبنى عليها خطة الشهر التالي وأولوياته.</div></div>
   </div>
 
   <p class="note-line" style="margin-top:auto">هذا العرض لا يتضمن وعودًا بأرقام مبيعات محددة، ولا ضمانًا لتصريف كامل المخزون. ما نقدمه نظام عمل واضح: أولويات مدروسة، تنفيذ موجَّه، ومراجعة شهرية تصحّح المسار بناءً على النتائج الفعلية.</p>
@@ -589,11 +651,11 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
 <!-- ============ 3. SCOPE ============ -->
 <section class="page" id="scope">
   <div class="ph"><span class="l">02 — نطاق العمل</span><span>Glitter Planet</span></div>
-  <h2 class="sec">ما يشمله العمل وما لا يشمله</h2>
+  <h2 class="sec rv">ما يشمله العمل وما لا يشمله</h2>
   <div class="sec-rule"></div>
 
   <div class="grid2">
-    <div class="svc">
+    <div class="svc rv">
       <div class="svc-head">
         <div class="badge">أ</div>
         <div><h3>الاستراتيجية التسويقية والتخطيط</h3><div class="sub">ماذا نبيع، لمن، وبأي عرض</div></div>
@@ -609,7 +671,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
         <li>تحديد أهداف وأنشطة كل شهر.</li>
       </ul>
     </div>
-    <div class="svc">
+    <div class="svc rv">
       <div class="svc-head">
         <div class="badge">ب</div>
         <div><h3>استراتيجية المحتوى والتوجيه الإبداعي</h3><div class="sub">خطة محتوى وتوجيهات جاهزة للتنفيذ</div></div>
@@ -625,7 +687,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
         <li>ربط خطة المحتوى بأولويات البيع وأهداف الشهر.</li>
       </ul>
     </div>
-    <div class="svc">
+    <div class="svc rv">
       <div class="svc-head">
         <div class="badge">ج</div>
         <div><h3>استراتيجية الإعلانات والتنسيق مع Media&nbsp;Buyer</h3><div class="sub">التوجيه التسويقي، والتنفيذ عند Media Buyer</div></div>
@@ -641,7 +703,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
         <li>تقديم توصيات لتطوير الحملات.</li>
       </ul>
     </div>
-    <div class="svc">
+    <div class="svc rv">
       <div class="svc-head">
         <div class="badge">د</div>
         <div><h3>تحليل الأداء والتطوير</h3><div class="sub">مراجعة شهرية تُنتج قرارات الشهر التالي</div></div>
@@ -661,7 +723,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
 
   <p class="note-line" style="margin:5mm 0 4mm">مخرجات البندين (ب) و(د) وثائق تخطيط وتوجيه — خطة المحتوى والأفكار والـHooks والـCaptions والـCTAs والـCreative Briefs والتقارير — وليست مواد بصرية جاهزة للنشر. إعداد الحملات الإعلانية وتنفيذها والمزايدة والتحسين المباشر مسؤولية Media Buyer المخصص للتنفيذ.</p>
 
-  <div class="panel-dark">
+  <div class="panel-dark rv">
     <h4>ما لا يشمله نطاق العمل</h4>
     <ul>
       <li>تصوير المنتجات.</li>
@@ -683,7 +745,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
 <section class="page airy" id="store">
   <div class="ph"><span class="l">03 — إضافة مجانية</span><span>Glitter Planet</span></div>
 
-  <div class="free-hero">
+  <div class="free-hero rv">
     <div class="dots"></div>
     <div class="inner">
       <div class="free-tag">إضافة مجانية عند بدء التعاون</div>
@@ -692,7 +754,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
     </div>
   </div>
 
-  <div class="free-body">
+  <div class="free-body rv">
     <h4>ما تشمله المراجعة</h4>
     <ul class="bul">
       <li>مراجعة الصفحة الرئيسية.</li>
@@ -706,12 +768,12 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
   </div>
 
   <div class="steps3" style="margin-top:9mm">
-    <div><div class="n">01</div><div class="t">مراجعة وتقرير ملاحظات</div><div class="d">مراجعة المتجر وتحديد النقاط ذات الأثر الأكبر على تجربة الشراء.</div></div>
-    <div><div class="n">02</div><div class="t">الاتفاق على قائمة التحسينات</div><div class="d">نحدد معًا التحسينات الأولية التي سيتم تنفيذها، قبل البدء فيها.</div></div>
-    <div><div class="n">03</div><div class="t">التنفيذ خلال الشهر الأول</div><div class="d">تنفيذ التحسينات المتفق عليها، بما لا يعطّل سير العمل التسويقي.</div></div>
+    <div class="rv"><div class="n">01</div><div class="t">مراجعة وتقرير ملاحظات</div><div class="d">مراجعة المتجر وتحديد النقاط ذات الأثر الأكبر على تجربة الشراء.</div></div>
+    <div class="rv"><div class="n">02</div><div class="t">الاتفاق على قائمة التحسينات</div><div class="d">نحدد معًا التحسينات الأولية التي سيتم تنفيذها، قبل البدء فيها.</div></div>
+    <div class="rv"><div class="n">03</div><div class="t">التنفيذ خلال الشهر الأول</div><div class="d">تنفيذ التحسينات المتفق عليها، بما لا يعطّل سير العمل التسويقي.</div></div>
   </div>
 
-  <div class="warn-box" style="margin-top:9mm">
+  <div class="warn-box rv" style="margin-top:9mm">
     <div class="lbl">حدود هذه الإضافة</div>
     <p>هذه الإضافة مخصصة للتحسينات الأولية المتفق عليها عند بدء التعاون، ولا تشمل إعادة بناء المتجر أو رفع جميع المنتجات أو البرمجة الخاصة أو التطويرات الإضافية.</p>
     <p>أي تطوير إضافي أو تعديلات موسّعة يتم تسعيره بشكل منفصل وبعد موافقة العميل.</p>
@@ -723,12 +785,12 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
 <!-- ============ 5. PROCESS + ROADMAP ============ -->
 <section class="page airy" id="process">
   <div class="ph"><span class="l">04 — طريقة العمل</span><span>Glitter Planet</span></div>
-  <h2 class="sec">دورة شهرية متكررة، ومسار ثلاثة أشهر</h2>
+  <h2 class="sec rv">دورة شهرية متكررة، ومسار ثلاثة أشهر</h2>
   <div class="sec-rule"></div>
   <p class="small" style="margin-bottom:5mm">كل شهر يمر بالمراحل الأربع نفسها، لكن محتواها يتغير حسب نتائج الشهر السابق وأولويات البيع الحالية. هذه دورة متكررة، وليست خطة ثابتة تُنفَّذ مرة واحدة.</p>
 
   <div class="flow">
-    <div class="fcol">
+    <div class="fcol rv">
       <div class="fn">1</div>
       <div class="fw">بداية الشهر</div>
       <h4>التخطيط والتحليل</h4>
@@ -739,7 +801,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
         <li>إعداد الخطة التسويقية والعروض.</li>
       </ul>
     </div>
-    <div class="fcol">
+    <div class="fcol rv">
       <div class="fn">2</div>
       <div class="fw">الأسبوع الأول</div>
       <h4>التوجيه والتجهيز</h4>
@@ -750,7 +812,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
         <li>التنسيق مع فريق العميل والـMedia Buyer.</li>
       </ul>
     </div>
-    <div class="fcol">
+    <div class="fcol rv">
       <div class="fn">3</div>
       <div class="fw">خلال الشهر</div>
       <h4>المتابعة والتقييم</h4>
@@ -761,7 +823,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
         <li>تقديم توصيات للتحسين.</li>
       </ul>
     </div>
-    <div class="fcol">
+    <div class="fcol rv">
       <div class="fn">4</div>
       <div class="fw">نهاية الشهر</div>
       <h4>التقرير والتطوير</h4>
@@ -774,7 +836,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
     </div>
   </div>
 
-  <div class="panel-soft" style="margin-top:5mm">
+  <div class="panel-soft rv" style="margin-top:5mm">
     <h4>ما يخرج من كل شهر</h4>
     <p>خطة تسويقية شهرية، خطة محتوى وتوجيهات إبداعية، أولويات إعلانية واضحة، ومتابعة مستمرة، وينتهي الشهر بتقرير أداء وتوصيات وخطة الشهر التالي — بحيث لا يبدأ أي شهر من نقطة الصفر.</p>
   </div>
@@ -783,7 +845,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
   <p class="small" style="margin-bottom:4mm">الثلاثة أشهر موضحة أدناه كإطار تقديري يوضح الاتجاه العام للعمل وتطوره شهرًا بشهر. وهي ليست مدة تعاقد إلزامية، ولا تعني ضمان تصريف كامل المخزون.</p>
 
   <div class="road">
-    <div class="rcard">
+    <div class="rcard rv">
       <div class="m">الشهر الأول</div>
       <h4>التأسيس والتجهيز والانطلاق</h4>
       <div class="goal"><b>الهدف:</b> تشغيل أول خطة تسويقية كاملة على المنتجات ذات الأولوية.</div>
@@ -795,7 +857,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
         <li>وضع العروض والتوجيهات الإعلانية.</li>
       </ul>
     </div>
-    <div class="rcard">
+    <div class="rcard rv">
       <div class="m">الشهر الثاني</div>
       <h4>تحليل النتائج وتحسين الأداء</h4>
       <div class="goal"><b>الهدف:</b> تحويل نتائج الشهر الأول إلى قرارات أدق.</div>
@@ -807,7 +869,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
         <li>التركيز على المنتجات الأكثر استجابة.</li>
       </ul>
     </div>
-    <div class="rcard">
+    <div class="rcard rv">
       <div class="m">الشهر الثالث</div>
       <h4>تعزيز المبيعات وإدارة المخزون المتبقي</h4>
       <div class="goal"><b>الهدف:</b> تعزيز ما ينجح، وتصريف ما تبقّى بعروض مناسبة.</div>
@@ -829,21 +891,21 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
 <!-- ============ 6. FEES + BUDGET ============ -->
 <section class="page airy" id="fees">
   <div class="ph"><span class="l">05 — العرض المالي</span><span>Glitter Planet</span></div>
-  <h2 class="sec">الأتعاب والميزانية والعمولة</h2>
+  <h2 class="sec rv">الأتعاب والميزانية والعمولة</h2>
   <div class="sec-rule"></div>
 
-  <div class="price-card">
+  <div class="price-card rv">
     <div class="glow"></div>
     <div class="inner">
       <div>
         <div class="lbl">أتعاب الاستراتيجية التسويقية وإدارة الأداء</div>
-        <div class="amt">4,000 <span class="cur">جنيه مصري / شهريًا</span></div>
+        <div class="amt"><span class="count" data-to="4000">4,000</span> <span class="cur">جنيه مصري / شهريًا</span></div>
       </div>
       <div class="cap"><b>نظام شهري قابل للتجديد</b>تُسدد الأتعاب مقدمًا في بداية كل شهر، مقابل خطة وأولويات مستقلة لكل شهر.</div>
     </div>
   </div>
 
-  <div class="inc">
+  <div class="inc rv">
     <h4>الأتعاب الشهرية تشمل</h4>
     <ul class="bul">
       <li>الاستراتيجية التسويقية.</li>
@@ -857,7 +919,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
     </ul>
   </div>
 
-  <table class="money" style="margin-top:4.5mm">
+  <table class="money rv" style="margin-top:4.5mm">
     <thead>
       <tr><th style="width:34%">البند</th><th style="width:21%">القيمة</th><th>الطريقة والملاحظات</th></tr>
     </thead>
@@ -903,7 +965,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
     </div>
   </div>
 
-  <div class="banner" style="margin-top:auto">
+  <div class="banner rv" style="margin-top:auto">
     <b>ثلاثة بنود منفصلة:</b> الأتعاب الشهرية (4,000 جنيه)، وميزانية الإعلان (حتى 5,000 جنيه تُدفع للمنصات)، وعمولة Media Buyer (15% على المبيعات المؤهَّلة). لا يُضاف أي بند منها إلى الآخر، ويظهر كل منها منفصلًا في أي مستند تعاقدي.
   </div>
 
@@ -913,12 +975,12 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
 <!-- ============ 7. RESPONSIBILITIES ============ -->
 <section class="page airy" id="resp">
   <div class="ph"><span class="l">06 — توزيع المسؤوليات</span><span>Glitter Planet</span></div>
-  <h2 class="sec">من المسؤول عن ماذا</h2>
+  <h2 class="sec rv">من المسؤول عن ماذا</h2>
   <div class="sec-rule"></div>
   <p class="small" style="margin-bottom:5mm">وضوح الحدود بين الاستراتيجية والتنفيذ والإعلانات هو ما يجعل العمل الشهري يسير بلا تعارض. الجدول التالي يوضح مسؤولية كل طرف بشكل صريح.</p>
 
   <div class="resp">
-    <div class="rcol hi">
+    <div class="rcol hi rv">
       <h4>Mohammed Essam</h4>
       <ul>
         <li>الاستراتيجية التسويقية.</li>
@@ -932,7 +994,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
         <li>التقرير الشهري والتوصيات.</li>
       </ul>
     </div>
-    <div class="rcol">
+    <div class="rcol rv">
       <h4>فريق كوكب الجليتر</h4>
       <ul>
         <li>تصوير المنتجات وتصوير الفيديو.</li>
@@ -946,7 +1008,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
         <li>توفير بيانات المنتجات بدقة.</li>
       </ul>
     </div>
-    <div class="rcol">
+    <div class="rcol rv">
       <h4>Media Buyer</h4>
       <ul>
         <li>إعداد الحملات الإعلانية.</li>
@@ -959,7 +1021,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
 
   <p class="note-line" style="margin-top:6mm">أي بند غير مذكور في عمود Mohammed Essam لا يُعد ضمن نطاق الخدمة الشهرية، ويمكن الاتفاق عليه بشكل منفصل.</p>
 
-  <div class="panel-soft" style="margin-top:auto">
+  <div class="panel-soft rv" style="margin-top:auto">
     <h4>لماذا هذا التوزيع مهم</h4>
     <p>الجهد التسويقي ينجح عندما يكون كل طرف مسؤولًا عن الجزء الذي يستطيع التحكم فيه. الاستراتيجية والقرار تُدار من جانبنا، والإنتاج اليومي والنشر وخدمة العملاء من فريق العميل، والتنفيذ الإعلاني الفني من Media Buyer — وبذلك تصبح النتائج قابلة للقياس والمراجعة.</p>
   </div>
@@ -970,10 +1032,10 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
 <!-- ============ 8. TERMS ============ -->
 <section class="page" id="terms">
   <div class="ph"><span class="l">07 — الشروط التجارية ومتطلبات البدء</span><span>Glitter Planet</span></div>
-  <h2 class="sec">الشروط التجارية ومتطلبات البدء</h2>
+  <h2 class="sec rv">الشروط التجارية ومتطلبات البدء</h2>
   <div class="sec-rule"></div>
 
-  <ol class="terms">
+  <ol class="terms rv">
     <li>التعاون بنظام شهري قابل للتجديد.</li>
     <li>يتم سداد الأتعاب الشهرية مقدمًا في بداية كل شهر.</li>
     <li>يتم إعداد خطة وأولويات مستقلة لكل شهر.</li>
@@ -987,7 +1049,7 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
 
   <h3 style="margin-top:7mm">متطلبات البدء</h3>
   <p class="small" style="margin-bottom:3.5mm">لبدء الشهر الأول بشكل صحيح، نحتاج إلى البنود التالية من فريق كوكب الجليتر:</p>
-  <ul class="check">
+  <ul class="check rv">
     <li>ملف Excel للمنتجات والمخزون.</li>
     <li>أسماء المنتجات والمواصفات والأحجام.</li>
     <li>الكميات المتاحة.</li>
@@ -999,12 +1061,12 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
   </ul>
 
   <div class="steps3" style="margin-top:9mm">
-    <div><div class="n">01</div><div class="t">الموافقة على العرض</div><div class="d">تحديد تاريخ البدء والشهر الأول للتعاون.</div></div>
-    <div><div class="n">02</div><div class="t">استلام متطلبات البدء</div><div class="d">بيانات المنتجات والمخزون وصلاحيات الوصول.</div></div>
-    <div><div class="n">03</div><div class="t">إطلاق الشهر الأول</div><div class="d">مراجعة وتحليل، ثم الاستراتيجية وخطة المحتوى.</div></div>
+    <div class="rv"><div class="n">01</div><div class="t">الموافقة على العرض</div><div class="d">تحديد تاريخ البدء والشهر الأول للتعاون.</div></div>
+    <div class="rv"><div class="n">02</div><div class="t">استلام متطلبات البدء</div><div class="d">بيانات المنتجات والمخزون وصلاحيات الوصول.</div></div>
+    <div class="rv"><div class="n">03</div><div class="t">إطلاق الشهر الأول</div><div class="d">مراجعة وتحليل، ثم الاستراتيجية وخطة المحتوى.</div></div>
   </div>
 
-  <div class="banner" style="margin-top:auto">
+  <div class="banner rv" style="margin-top:auto">
     كلما كانت بيانات المنتجات والمخزون أدق في البداية، كان ترتيب الأولويات والخطة الشهرية أدق. هذه البيانات هي أساس القرارات، وليست خطوة إدارية.
   </div>
 
@@ -1034,26 +1096,80 @@ table.money td.v small{display:block;font-weight:400;color:var(--mut);font-size:
   </div>
 </section>
 
+<button class="totop" id="totop" type="button" aria-label="إلى الأعلى">&uarr;</button>
 <script>
 (function(){
-  var prog=document.getElementById('prog');
+  var els=[].slice.call(document.querySelectorAll('.rv'));
+  var rules=[].slice.call(document.querySelectorAll('.sec-rule'));
+  function show(el,delay){setTimeout(function(){el.classList.add('in');},delay||0);}
+  if(!('IntersectionObserver' in window)){
+    els.forEach(function(e){e.classList.add('in');});
+    rules.forEach(function(e){e.classList.add('in');});
+  } else {
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(!e.isIntersecting)return;
+        var el=e.target;
+        if(el.classList.contains('sec-rule')){show(el,60);io.unobserve(el);return;}
+        var idx=0;
+        if(el.parentElement){idx=[].slice.call(el.parentElement.children).indexOf(el);}
+        show(el,Math.min(Math.max(idx,0),6)*75);
+        io.unobserve(el);
+      });
+    },{rootMargin:'0px 0px -6% 0px',threshold:0.06});
+    els.forEach(function(e){io.observe(e);});
+    rules.forEach(function(e){io.observe(e);});
+    setTimeout(function(){els.forEach(function(e){e.classList.add('in');});rules.forEach(function(e){e.classList.add('in');});},3000);
+  }
+  // counters
+  function fmt(n){return n.toLocaleString('en-US');}
+  function runCount(el){
+    var to=parseInt(el.getAttribute('data-to'),10)||0,t0=null,dur=1200;
+    function step(t){
+      if(t0===null)t0=t;
+      var p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3);
+      el.textContent=fmt(Math.round(to*e));
+      if(p<1)requestAnimationFrame(step);else el.textContent=fmt(to);
+    }
+    requestAnimationFrame(step);
+    setTimeout(function(){el.textContent=fmt(to);},dur+250);
+  }
+  var counts=[].slice.call(document.querySelectorAll('.count'));
+  if('IntersectionObserver' in window){
+    var io2=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){if(e.isIntersecting){runCount(e.target);io2.unobserve(e.target);}});
+    },{threshold:0.4});
+    counts.forEach(function(c){io2.observe(c);});
+  }
+  // back to top
+  var top=document.getElementById('totop');
+  var bar=document.querySelector('.topbar');
+  var lastY=0;
   function onScroll(){
+    var y=window.scrollY||document.documentElement.scrollTop;
+    if(top)top.classList.toggle('show',y>700);
+    if(bar){
+      if(y>lastY+6&&y>180){bar.classList.add('hide');}
+      else if(y<lastY-6||y<120){bar.classList.remove('hide');}
+      lastY=y;
+    }
     var h=document.documentElement.scrollHeight-window.innerHeight;
-    prog.style.width=(h>0?(window.scrollY/h*100):0)+'%';
+    var prog=document.getElementById('prog');
+    if(prog)prog.style.width=(h>0?(y/h*100):0)+'%';
   }
   window.addEventListener('scroll',onScroll,{passive:true});
   onScroll();
+  if(top)top.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  // nav active
   var links=[].slice.call(document.querySelectorAll('#nav a'));
   var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
   if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(entries){
+    var io3=new IntersectionObserver(function(entries){
       entries.forEach(function(e){
-        if(e.isIntersecting){
-          links.forEach(function(l,i){l.classList.toggle('on',secs[i]===e.target);});
-        }
+        if(e.isIntersecting){links.forEach(function(l,i){l.classList.toggle('on',secs[i]===e.target);});}
       });
     },{rootMargin:'-45% 0px -45% 0px'});
-    secs.forEach(function(s){if(s)io.observe(s);});
+    secs.forEach(function(s){if(s)io3.observe(s);});
   }
 })();
 </script>
