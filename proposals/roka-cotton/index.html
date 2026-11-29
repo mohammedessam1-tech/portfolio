@@ -80,7 +80,7 @@ h2{font-size:clamp(27px,3.6vw,40px);line-height:1.35;margin:2px 0 0;font-weight:
 .fc.ok{background:linear-gradient(160deg,#eef8f1,#fff);border-color:#cfe8d8}.fc.ok .n{background:#d9f0e1;color:#14833d}
 .note{font-size:14.5px;color:var(--mut);margin-top:16px}
 /* steps */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;margin-top:8px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative;margin-top:8px}
 .step{padding:0 14px;text-align:center;position:relative}
 .step .c{width:64px;height:64px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px;margin:0 auto 14px;position:relative;z-index:1;box-shadow:0 0 0 8px var(--ice)}
 .step:not(:last-child):after{content:"";position:absolute;top:32px;right:calc(50% + 40px);left:calc(-50% + 40px);height:2px;background:repeating-linear-gradient(90deg,#9db8de 0 6px,transparent 6px 12px);transform:scaleX(-1)}
@@ -217,7 +217,7 @@ h2{font-size:clamp(27px,3.6vw,40px);line-height:1.35;margin:2px 0 0;font-weight:
 
 <section class="sec w rv" id="audit">
  <div class="eye">فحص المتجر</div><h2>اللي لقيته وأنا بتصفح المتجر</h2><div class="rule"></div>
- <p class="lead">راجعت المتجر من برا، زي ما أي عميل بيشوفه، من غير دخول للوحة التحكم. دي النقاط اللي بتأثر على قرار الشراء.</p>
+ <p class="lead">راجعت المتجر زي ما أي عميل بيشوفه. دي النقاط اللي بتأثر على قرار الشراء.</p>
  <div class="fgrid">
   <div class="fc"><div class="n">1</div><h3>أقسام فاضية</h3><p>أقسام زي «اولادي» و«بناتي» و«سروال» بتفتح من غير أي منتج، والعميل بيحس إن المتجر ناقص.</p></div>
   <div class="fc"><div class="n">2</div><h3>قسم قالب فاضي في الرئيسية</h3><p>قسم «Shop the look» ظاهر مرتين بنص إنجليزي جاهز من القالب ومن غير محتوى.</p></div>
@@ -226,16 +226,15 @@ h2{font-size:clamp(27px,3.6vw,40px);line-height:1.35;margin:2px 0 0;font-weight:
   <div class="fc"><div class="n">5</div><h3>أزرار شراء مختلفة</h3><p>بعض المنتجات فيها «أضف للسلة» وبعضها «اضغط هنا للشراء» بس، وده بيعمل لخبطة في رحلة الشراء.</p></div>
   <div class="fc ok"><div class="n">✓</div><h3>اللي شغال كويس</h3><p>صور المنتجات احترافية، والأسعار تنافسية، وشحن مجاني فوق 1,200 جنيه فكرة قوية لما تتظبط.</p></div>
  </div>
- <p class="note">النقاط دي من مراجعة خارجية. أي حاجة محتاجة لوحة التحكم هتأكد منها أول ما أبدأ.</p>
+ <p class="note">النقاط دي من مراجعة المتجر زي ما بيظهر للعميل، وقائمة التعديلات بتتثبت حسب الباقة اللي تختاروها.</p>
 </section>
 
 <section class="sec w rv" id="plan">
  <div class="eye">طريقة الشغل</div><h2>إزاي هنشتغل سوا</h2><div class="rule"></div>
  <div class="steps">
-  <div class="step"><div class="c">1</div><h3>البداية</h3><p>صلاحية أدمن على المتجر والبيانات المطلوبة</p></div>
-  <div class="step"><div class="c">2</div><h3>التقييم من جوه</h3><p>مراجعة لوحة التحكم وتثبيت قائمة التعديلات</p></div>
-  <div class="step"><div class="c">3</div><h3>التنفيذ</h3><p>شغل الباقة المختارة على المتجر نفسه</p></div>
-  <div class="step"><div class="c">4</div><h3>المراجعة والتسليم</h3><p>اختبار رحلة الشراء ومراجعة التعديلات معاكم</p></div>
+  <div class="step"><div class="c">1</div><h3>اختيار الباقة</h3><p>تختاروا الباقة المناسبة وتحوّلوا المقدم</p></div>
+  <div class="step"><div class="c">2</div><h3>التنفيذ</h3><p>أبدأ التحسينات على المتجر نفسه</p></div>
+  <div class="step"><div class="c">3</div><h3>المراجعة والتسليم</h3><p>اختبار رحلة الشراء ومراجعة التعديلات معاكم</p></div>
  </div>
 </section>
 
@@ -334,7 +333,6 @@ h2{font-size:clamp(27px,3.6vw,40px);line-height:1.35;margin:2px 0 0;font-weight:
 <section class="sec w rv" id="start">
  <div class="eye">للبداية</div><h2>المطلوب منكم</h2><div class="rule"></div>
  <ul class="need">
-  <li><svg><use href="#ck"/></svg>صلاحية أدمن على المتجر</li>
   <li><svg><use href="#ck"/></svg>قائمة الأسعار النهائية والمقاسات والألوان المتوفرة</li>
   <li><svg><use href="#ck"/></svg>جدول المقاسات الفعلي بالسنتيمتر</li>
   <li><svg><use href="#ck"/></svg>صور المنتجات الأصلية واللوجو</li>
