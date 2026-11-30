@@ -91,7 +91,10 @@ h2{font-size:clamp(27px,3.6vw,40px);line-height:1.35;margin:2px 0 0;font-weight:
 .pkg:hover{transform:translateY(-5px);box-shadow:0 20px 44px rgba(20,17,12,.12)}
 .pkg .tag{align-self:flex-start;background:var(--ice);color:var(--blue);font-weight:700;font-size:13px;border-radius:999px;padding:3px 14px}
 .pkg h3{font-size:23px;margin:14px 0 2px;color:var(--navy)}
-.pkg .pr{display:flex;align-items:baseline;gap:8px;margin:4px 0}
+.pkg .pr{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 8px;margin:4px 0}
+.pkg .pr s{flex:0 0 100%;font-size:20px;line-height:1.2;color:#b1a488;font-weight:600}
+.feat .pr s{color:#d9cdb2}
+.cmp td s{color:#c3b896;font-size:13px}
 .pkg .pr b{font-size:52px;line-height:1.1;color:var(--blue);font-weight:800}
 .pkg .pr span{color:var(--mut)}
 .pkg .pl{color:var(--mut);font-size:15.5px;margin:0 0 18px}
@@ -215,11 +218,11 @@ h2{font-size:clamp(27px,3.6vw,40px);line-height:1.35;margin:2px 0 0;font-weight:
 
 <section class="sec w rv" id="packages">
  <div class="eye">الباقات</div><h2>اختار الباقة المناسبة</h2><div class="rule"></div>
- <p class="lead">3 باقات، كل واحدة مستوى أعلى من اللي قبلها. باقة الشامل بتوصل لأقرب شكل ممكن للتصميم المرجعي.</p>
+ <p class="lead">3 باقات، كل واحدة مستوى أعلى من اللي قبلها. باقة الشامل بتوصل لأقرب شكل ممكن للتصميم المرجعي.<br><b style="color:var(--blue)">الخصم ساري لو بدأت خلال 3 أيام.</b></p>
  <div class="pk">
   <article class="pkg">
    <span class="tag">للبداية</span><h3>التأسيس</h3>
-   <div class="pr"><b>1,500</b><span>جنيه</span></div><p class="pl">تجهيز المتجر بإمكانيات القالب. التسليم في يومين.</p>
+   <div class="pr"><s>1,800</s><b>1,500</b><span>جنيه</span></div><p class="pl">تجهيز المتجر بإمكانيات القالب. التسليم في يومين.</p>
    <ul>
     <li><svg><use href="#ck"/></svg>واجهة رئيسية بهوية البراند (أسود وكريمي) بإمكانيات القالب</li>
     <li><svg><use href="#ck"/></svg>تجهيز الأقسام والقوائم: رجالي وحريمي، وإخفاء الأطفال</li>
@@ -231,7 +234,7 @@ h2{font-size:clamp(27px,3.6vw,40px);line-height:1.35;margin:2px 0 0;font-weight:
   </article>
   <article class="pkg">
    <span class="tag">تظبيط احترافي</span><h3>الاحتراف</h3>
-   <div class="pr"><b>2,500</b><span>جنيه</span></div><p class="pl">نفس بنود التأسيس بمستوى وجودة أعلى، مع الشحن والسياسات والنظام. التسليم في تلاتة أيام.</p>
+   <div class="pr"><s>3,000</s><b>2,500</b><span>جنيه</span></div><p class="pl">نفس بنود التأسيس بمستوى وجودة أعلى، مع الشحن والسياسات والنظام. التسليم في تلاتة أيام.</p>
    <ul>
     <li><svg><use href="#ck"/></svg>تظبيط احترافي للرئيسية بإمكانيات القالب: بانر رئيسي، كروت أقسام، شريط مميزات، وشبكة أحدث الموديلات</li>
     <li><svg><use href="#ck"/></svg>تجهيز الأقسام والقوائم وضبط اللغتين بشكل كامل</li>
@@ -246,7 +249,7 @@ h2{font-size:clamp(27px,3.6vw,40px);line-height:1.35;margin:2px 0 0;font-weight:
   <article class="pkg feat">
    <div class="ribbon">أقرب للتصميم المرجعي</div>
    <span class="tag">الشامل</span><h3>الشامل</h3>
-   <div class="pr"><b>4,000</b><span>جنيه</span></div><p class="pl">أعلى مستوى تخصيص، مع النظام والدومين والتدريب. التسليم في خمسة أيام.</p>
+   <div class="pr"><s>5,000</s><b>4,000</b><span>جنيه</span></div><p class="pl">أعلى مستوى تخصيص، مع النظام والدومين والتدريب. التسليم في خمسة أيام.</p>
    <ul>
     <li><svg><use href="#ck"/></svg>توصيل الرئيسية لأقرب شكل ممكن للتصميم المرجعي</li>
     <li><svg><use href="#ck"/></svg>تظبيط كامل للأقسام واللغتين والشحن وWeSell والسياسات</li>
@@ -272,7 +275,7 @@ h2{font-size:clamp(27px,3.6vw,40px);line-height:1.35;margin:2px 0 0;font-weight:
    <tr><td>جلسة تدريب على الإدارة</td><td class="no">—</td><td class="no">—</td><td class="y f">✓</td></tr>
    <tr><td>دعم تعديلات بعد التسليم</td><td class="no">—</td><td>5 أيام</td><td class="f">7 أيام</td></tr>
    <tr><td>مدة التنفيذ</td><td>يومين</td><td>تلاتة أيام</td><td class="f">خمسة أيام</td></tr>
-   <tr><td>السعر</td><td><b>1,500</b></td><td><b>2,500</b></td><td class="f"><b>4,000</b></td></tr>
+   <tr><td>السعر</td><td><s>1,800</s><br><b>1,500</b></td><td><s>3,000</s><br><b>2,500</b></td><td class="f"><s>5,000</s><br><b>4,000</b></td></tr>
   </tbody>
  </table>
  <div class="daf" style="margin-top:44px">
@@ -353,6 +356,6 @@ if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add(
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.06});
 els.forEach(function(e){io.observe(e)});})();
 </script>
-<!-- DAF-SECTION-LIVE -->
+<!-- DISCOUNT-LIVE -->
 </body>
 </html>
