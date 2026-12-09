@@ -63,8 +63,10 @@
             body: payload,
             keepalive: true,
           }).catch(function () {});
-          new Image().src =
-            "https://abacus.jasoncameron.dev/hit/almotahida-visits/opens-v1?t=" + Date.now();
+          fetch(
+            "https://abacus.jasoncameron.dev/hit/almotahida-visits/opens-v1?t=" + Date.now(),
+            { mode: "no-cors", cache: "no-store", keepalive: true }
+          ).catch(function () {});
         } catch (e) {}
       })();
     </script>
