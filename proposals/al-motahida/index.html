@@ -36,5 +36,27 @@
   </head>
   <body>
     <div id="root"></div>
+    <!-- visit ping: one hit per page load, no personal data -->
+    <script>
+      (function () {
+        try {
+          var ref = "";
+          try {
+            if (document.referrer) ref = new URL(document.referrer).host;
+          } catch (e) {}
+          var payload = JSON.stringify({
+            p: location.pathname,
+            r: ref,
+            l: navigator.language || "",
+          });
+          fetch("https://ntfy.sh/almotahida-visits-9m4tq2xk7", {
+            method: "POST",
+            mode: "no-cors",
+            body: payload,
+            keepalive: true,
+          }).catch(function () {});
+        } catch (e) {}
+      })();
+    </script>
   </body>
 </html>
