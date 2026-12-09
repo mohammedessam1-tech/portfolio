@@ -44,7 +44,15 @@
           try {
             if (document.referrer) ref = new URL(document.referrer).host;
           } catch (e) {}
+          var d = new Date();
+          var off = -d.getTimezoneOffset();
+          var pad = function (n) { return (n < 10 ? "0" : "") + n; };
+          var local =
+            d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()) +
+            "T" + pad(d.getHours()) + ":" + pad(d.getMinutes()) + ":" + pad(d.getSeconds()) +
+            (off >= 0 ? "+" : "-") + pad(Math.floor(Math.abs(off) / 60)) + ":" + pad(Math.abs(off) % 60);
           var payload = JSON.stringify({
+            t: local,
             p: location.pathname,
             r: ref,
             l: navigator.language || "",
