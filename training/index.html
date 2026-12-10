@@ -120,6 +120,7 @@ body::before{
     radial-gradient(680px 420px at 78% -8%, rgba(255,230,0,.10), transparent 62%),
     radial-gradient(520px 380px at 8% 12%, rgba(0,229,255,.055), transparent 60%);
 }
+[hidden]{display:none !important}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 h1,h2,h3,h4{margin:0;font-family:var(--font-display);font-weight:600;line-height:1.22;letter-spacing:-.01em}
@@ -270,7 +271,8 @@ dialog.plr::backdrop{background:rgba(4,5,6,.86);backdrop-filter:blur(6px)}
 .plr-close:hover{color:var(--text);border-color:var(--accent)}
 .plr-media{position:relative;background:#000;aspect-ratio:16/9}
 .plr-media iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.plr-empty{aspect-ratio:16/9;display:grid;place-items:center;text-align:center;padding:26px;background:radial-gradient(circle at 50% 40%,rgba(255,230,0,.07),transparent 65%)}
+.plr-media.is-empty{aspect-ratio:auto}
+.plr-empty{min-height:260px;display:grid;place-items:center;text-align:center;padding:32px 24px;background:radial-gradient(circle at 50% 40%,rgba(255,230,0,.07),transparent 65%)}
 .plr-empty p{color:var(--muted);font-size:14.5px;max-width:26em;font-weight:300}
 .plr-empty b{display:block;color:var(--text);font-family:var(--font-display);font-size:1.05rem;font-weight:600;margin-bottom:8px}
 .plr-foot{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:14px 18px;border-top:1px solid var(--line)}
@@ -400,7 +402,7 @@ dialog.plr::backdrop{background:rgba(4,5,6,.86);backdrop-filter:blur(6px)}
         </form>
         <p class="gate-msg" id="gateMsg" role="status" aria-live="polite"></p>
         <p class="gate-note" id="gateNote">
-          <span>نسخة معاينة:</span> <span>الكود دلوقتي <code>demo</code></span> <span>· في النسخة الحقيقية كل عميل بياخد كود خاص بيه.</span>
+          <span>نسخة معاينة: الكود دلوقتي <code>demo</code>. في النسخة الحقيقية كل عميل بياخد كود خاص بيه.</span>
         </p>
       </div>
 
@@ -652,6 +654,7 @@ dialog.plr::backdrop{background:rgba(4,5,6,.86);backdrop-filter:blur(6px)}
     current = n;
     plrTitle.textContent = 'الدرس ' + n + ' · ' + lesson.title;
     plrMedia.innerHTML = '';
+    plrMedia.classList.toggle('is-empty', !lesson.ready);
     if (lesson.ready) {
       var iframe = document.createElement('iframe');
       iframe.src = 'https://www.youtube-nocookie.com/embed/' + lesson.yt + '?rel=0&modestbranding=1&playsinline=1&autoplay=1';
