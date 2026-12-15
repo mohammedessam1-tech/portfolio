@@ -225,7 +225,7 @@
         
         <!-- LEFT: Photo & Quick Status Card -->
         <div class="lg:col-span-4 space-y-6 reveal-up">
-          <div class="relative bg-brutal-gray border-4 border-brutal-yellow shadow-brutal-yellow overflow-hidden group">
+          <div class="no-print relative bg-brutal-gray border-4 border-brutal-yellow shadow-brutal-yellow overflow-hidden group">
             <div class="relative overflow-hidden bg-black">
               <img src="images/profile_3d.jpg" alt="Mohammed Essam — E-commerce & Website Specialist" class="w-full h-80 sm:h-96 object-cover object-top group-hover:scale-105 transition-transform duration-500" />
               <div class="absolute top-3 left-3 bg-brutal-dark/90 backdrop-blur-sm border border-brutal-yellow/40 px-3 py-1 font-mono text-[10px] text-brutal-yellow uppercase tracking-widest font-bold shadow-brutal">
@@ -239,12 +239,9 @@
           </div>
 
           <!-- Quick Action Buttons -->
-          <div class="flex flex-col gap-3 font-mono text-xs">
-            <a href="assets/cv/Mohammed_Essam_CV_2026.pdf" download="Mohammed_Essam_CV_2026.pdf" target="_blank" rel="noopener noreferrer" title="Download Mohammed Essam CV" aria-label="Download Mohammed Essam CV" class="w-full inline-flex items-center justify-center gap-2 p-3 bg-brutal-yellow text-brutal-dark hover:bg-brutal-orange transition-all font-bold border-2 border-brutal-dark shadow-brutal">
-              <i class="fas fa-arrow-down"></i> Download CV ↓
-            </a>
-            <button onclick="window.print()" class="w-full inline-flex items-center justify-center gap-2 p-3 bg-brutal-gray border-2 border-brutal-light/20 hover:border-brutal-yellow hover:text-brutal-yellow transition-all text-brutal-light font-bold shadow-brutal cursor-pointer">
-              <i class="fas fa-print text-brutal-yellow"></i> Print / Save PDF
+          <div class="no-print flex flex-col gap-3 font-mono text-xs">
+            <button type="button" onclick="window.print()" title="Download CV as PDF" aria-label="Download CV as PDF" class="w-full inline-flex items-center justify-center gap-2 p-3 bg-brutal-yellow text-brutal-dark hover:bg-brutal-orange transition-all font-bold border-2 border-brutal-dark shadow-brutal cursor-pointer">
+              <i class="fas fa-arrow-down"></i> Download CV (PDF) ↓
             </button>
             <a href="work.html" class="w-full inline-flex items-center justify-center gap-2 p-3 bg-brutal-gray border-2 border-brutal-light/20 hover:border-brutal-cyan hover:text-brutal-cyan transition-all text-brutal-light font-bold shadow-brutal">
               <i class="fas fa-briefcase text-brutal-cyan"></i> View Full Portfolio (23 Projects)
@@ -811,7 +808,7 @@
   </section>
 
   <!-- ═══════════════════════════════════════════ CTA ═══ -->
-  <section class="py-20 bg-brutal-yellow text-brutal-dark text-center border-t-4 border-brutal-dark">
+  <section class="no-print py-20 bg-brutal-yellow text-brutal-dark text-center border-t-4 border-brutal-dark">
     <div class="max-w-3xl mx-auto px-4 space-y-4">
       <h2 class="font-mono font-bold text-3xl sm:text-4xl uppercase">Ready to work with Mohammed?</h2>
       <p class="font-grotesk text-base text-brutal-dark/80">Let's discuss how we can build or optimize your e-commerce stores, website administration, and digital workflows.</p>
@@ -949,5 +946,158 @@
   </div>
 
   <script src="js/main.js"></script>
+
+  <!-- Print-only CV: what the Download CV button prints -->
+  <div id="print-cv" dir="ltr">
+    <style>
+#print-cv { display: none; }
+@media print {
+  @page { size: A4; margin: 12mm 14mm 11mm 14mm; }
+  html, body { background: #fff !important; margin: 0 !important; padding: 0 !important; }
+  body > *:not(#print-cv) { display: none !important; }
+  #print-cv { display: block !important; direction: ltr !important; text-align: left !important; unicode-bidi: isolate !important; color: #14181d; font-family: "Space Grotesk", "Cairo", Arial, sans-serif; font-size: 9.3pt; line-height: 1.32; }
+  #print-cv * { box-shadow: none !important; text-shadow: none !important; background: transparent !important; }
+  #print-cv h1 { font-size: 20pt; margin: 0; letter-spacing: .4pt; text-transform: uppercase; color: #14181d; }
+  #print-cv .pc-role { font-size: 11.5pt; font-weight: 700; color: #1b3a5c; margin: 1pt 0 0; }
+  #print-cv .pc-tag { font-size: 9pt; color: #3d4650; margin: 3pt 0 0; }
+  #print-cv .pc-contact { font-size: 8.6pt; color: #3d4650; margin: 4pt 0 0; }
+  #print-cv hr { border: 0; border-top: 2pt solid #14181d; margin: 7pt 0 0; }
+  #print-cv h2 { font-size: 8.6pt; letter-spacing: 1pt; text-transform: uppercase; color: #1b3a5c;
+                margin: 9pt 0 0; padding-bottom: 2pt; border-bottom: .6pt solid #b9c2cc; }
+  #print-cv h3 { font-size: 8.4pt; letter-spacing: .6pt; text-transform: uppercase; color: #14181d; margin: 7pt 0 2pt; }
+  #print-cv p { margin: 3pt 0 0; text-align: justify; }
+  #print-cv .pc-comp { margin: 2.4pt 0 0; }
+  #print-cv .pc-entry { margin: 5pt 0 0; page-break-inside: avoid; }
+  #print-cv .pc-head { font-weight: 700; font-size: 9.4pt; }
+  #print-cv .pc-meta { font-size: 8.5pt; color: #4d5761; margin-top: .6pt; }
+  #print-cv ul { margin: 1.8pt 0 0; padding-left: 12pt; list-style: disc outside; }
+  #print-cv li { list-style: disc outside; }
+  #print-cv li { margin: 0 0 1pt; }
+  #print-cv .pc-note { font-size: 8.5pt; color: #3d4650; margin: 2pt 0 0; }
+  #print-cv b { color: #14181d; }
+  #print-cv .pc-skills div { margin: 2pt 0 0; }
+}
+    </style>
+
+  <header>
+    <h1>Mohammed Essam</h1>
+    <div class="pc-role">E-commerce &amp; Website Specialist</div>
+    <div class="pc-tag">Shopify | Easy Orders | E-commerce Operations | AI-Assisted Apps</div>
+    <div class="pc-contact">Giza, Egypt &nbsp;|&nbsp; +20 101 892 3563 &nbsp;|&nbsp; hello@mohammedessam.site &nbsp;|&nbsp; mohammedessam.site</div>
+    <hr>
+  </header>
+
+  <h2>Professional Summary</h2>
+  <p>E-commerce and Website Specialist with 5 years of experience, working independently since 2021 on 18+ Shopify and Easy Orders stores, from setup and customization to management, optimization, and day-to-day operations. Built a steady progression in social media, e-commerce operations, and account management with agencies and brands across Egypt, Saudi Arabia, and Türkiye, including remote work with an international technology and digital media company. Also builds AI-assisted web apps, internal systems, MVPs, and workflow solutions using vibe coding and no-code/low-code tools.</p>
+
+  <h2>Core Competencies</h2>
+  <div class="pc-comp"><b>E-commerce &amp; Store Building:</b> Shopify, Easy Orders, Store Setup, Theme Customization, Product &amp; Collection Management, Store Management, Order Operations, Arabic/RTL, Domains, Business Email, Payment &amp; Shipping Setup, Basic SEO, CRO, WhatsApp Integration.</div>
+  <div class="pc-comp"><b>Website Administration:</b> WordPress, Product Management, Content Updates, Website Maintenance.</div>
+  <div class="pc-comp"><b>Social Media &amp; Operations:</b> Social Media Management, Content Planning, Community Management, Account Management, Client Communication, Project &amp; Team Coordination, Reporting, Workflow Optimization.</div>
+  <div class="pc-comp"><b>AI &amp; Vibe Coding:</b> AI-Assisted App Development, Vibe Coding, MVP Development, Internal Business Systems, AI Workflow Design, Prompt Engineering, No-Code/Low-Code Development.</div>
+
+  <h2>Professional Experience</h2>
+
+  <div class="pc-entry">
+    <div class="pc-head">Freelance E-commerce &amp; Website Specialist | Independent</div>
+    <div class="pc-meta">2021 - Present | Remote</div>
+    <ul>
+      <li>Built, customized, and managed 18+ e-commerce stores on Shopify and Easy Orders across fashion, furniture, electronics, and beauty, covering setup, optimization, and operational support.</li>
+      <li>Configure products, collections, content, navigation, domains, business email, payment methods, shipping options, WhatsApp, and Arabic/RTL storefront experiences.</li>
+      <li>Support basic SEO, CRO, store usability, and ongoing website improvements; manage WordPress websites through product updates, content updates, and website administration.</li>
+    </ul>
+    <div class="pc-note"><b>Services:</b> E-commerce marketing, website design and build, vibe coding, building systems, automation, file preparation, research, AI work, product images, and short videos and reels.</div>
+    <div class="pc-note"><b>Selected Shopify Projects (8+):</b> Arlo Furniture, Techno Store EG, Veloye, Skinbooster, Beescaree.</div>
+    <div class="pc-note"><b>Selected Easy Orders Projects (8+):</b> Bebo Store EG, Refa Oils, Inaya, Tfawl, Vexaaa, Satr Modest Activewear, Redbul Cup.</div>
+  </div>
+
+  <h3>Digital Operations, Account &amp; Social Media Roles | 2023 - Present</h3>
+  <div class="pc-note">Career progression: Social Media Moderator → Team Leader → E-commerce Specialist → Operations Manager → Account Manager, across agency, remote, and in-house roles in Egypt, Saudi Arabia, and Türkiye.</div>
+
+  <div class="pc-entry">
+    <div class="pc-head">Account Manager | Brand Up Agency</div>
+    <div class="pc-meta">Sep 2026 - Nov 2026 | Part-time | Saudi Arabia - Remote</div>
+    <ul>
+      <li>Coordinate account requirements and communication between clients and internal creative and marketing teams.</li>
+      <li>Translate client requirements into clear tasks, priorities, and deliverables, and follow up on content, design, and account workflows.</li>
+      <li>Support account planning, reporting, documentation, and day-to-day project coordination.</li>
+    </ul>
+  </div>
+
+  <div class="pc-entry">
+    <div class="pc-head">Social Media Content Specialist | Wisdar Network</div>
+    <div class="pc-meta">Feb 2026 - Aug 2026 | Full-time (6-month contract) | Istanbul, Türkiye - Remote</div>
+    <ul>
+      <li>Supported multi-platform content operations for an Istanbul-based international technology and digital media company serving multiple regional markets.</li>
+      <li>Prepared and optimized visual and written content while coordinating publishing schedules and maintaining brand standards.</li>
+      <li>Used AI tools to accelerate content preparation, research, and repetitive production workflows.</li>
+    </ul>
+  </div>
+
+  <div class="pc-entry">
+    <div class="pc-head">Social Media &amp; Operations Manager | Arcasa Furniture &amp; Decor</div>
+    <div class="pc-meta">2025 - Feb 2026 | Cairo, Egypt</div>
+    <ul>
+      <li>Managed social media operations, content execution, moderation workflows, and recurring reporting across the brand's digital channels.</li>
+      <li>Coordinated external marketing partners, internal teams, showroom/factory operations, and management to maintain consistent execution.</li>
+      <li>Served as a key coordinator for website development, CRM implementation, and internal digital workflow organization.</li>
+    </ul>
+  </div>
+
+  <div class="pc-entry">
+    <div class="pc-head">Social Media Specialist Coordinator | Emerald Interiors</div>
+    <div class="pc-meta">Early 2025 - Sep 2025</div>
+    <ul><li>Coordinated social media content execution, publishing schedules, website content updates, and digital platform maintenance.</li></ul>
+  </div>
+
+  <div class="pc-entry">
+    <div class="pc-head">E-commerce Specialist | Balance Egypt</div>
+    <div class="pc-meta">2024 - Early 2025</div>
+    <ul>
+      <li>Managed day-to-day e-commerce website operations, including product uploads, product information, categories, and content updates, keeping website information accurate and up to date.</li>
+      <li>Supported online order processing and coordination to maintain a smooth customer journey.</li>
+    </ul>
+  </div>
+
+  <div class="pc-entry">
+    <div class="pc-head">Social Media Moderator Team Leader | You Media Agency</div>
+    <div class="pc-meta">2023 - 2024 (8 months)</div>
+    <ul><li>Led and trained a social media moderation team, monitored response quality and workflows, and prepared operational reports.</li></ul>
+  </div>
+
+  <div class="pc-entry">
+    <div class="pc-head">Social Media Moderator | Elvaya Agency</div>
+    <div class="pc-meta">2023 - 2024</div>
+    <ul><li>Managed daily customer interactions, community management, content publishing support, and issue escalation.</li></ul>
+  </div>
+
+  <h2>Earlier Experience</h2>
+  <div class="pc-entry">
+    <div class="pc-head">Sales Officer | Loca Pack for Packing</div>
+    <div class="pc-meta">2020 - 2023 (3 years)</div>
+    <ul><li>Managed customer inquiries, product presentations, sales follow-ups, order requirements, and delivery coordination.</li></ul>
+  </div>
+
+  <h2>AI-Assisted App Development &amp; Vibe Coding</h2>
+  <ul>
+    <li>Build functional web applications, MVPs, dashboards, internal business systems, and workflow tools using AI-assisted development and vibe coding.</li>
+    <li>Transform business requirements into working prototypes and practical digital solutions using AI coding agents and no-code/low-code platforms.</li>
+  </ul>
+  <div class="pc-note"><b>Tools:</b> Lovable, Replit, Google AI Studio, ChatGPT, Claude, Gemini, Manus.</div>
+
+  <h2>Technical Skills &amp; Tools</h2>
+  <div class="pc-skills">
+    <div><b>E-commerce:</b> Shopify, Easy Orders, Theme Customization, Product Management, Arabic/RTL, Payment &amp; Shipping Setup, Basic SEO, CRO.</div>
+    <div><b>Website Administration:</b> WordPress, Product Updates, Content Updates, Website Maintenance.</div>
+    <div><b>AI &amp; Development:</b> ChatGPT, Claude, Gemini, Google AI Studio, Lovable, Replit, Manus, AI-Assisted Coding, Vibe Coding, Prompt Engineering.</div>
+    <div><b>Marketing &amp; Content:</b> Meta Business Suite, Social Media Management, Content Planning, Community Management, Canva, CapCut, Keyword Research.</div>
+    <div><b>Operations &amp; Collaboration:</b> Notion, Slack, Microsoft Office, CRM Workflows, Reporting, Project Coordination.</div>
+  </div>
+
+  <h2>Education &amp; Certifications</h2>
+  <div class="pc-note"><b>Bachelor of Laws (LL.B.)</b> — Cairo University | 2022</div>
+  <div class="pc-note">Full Stack Digital Marketing (2026) | Build Shopify Stores — almentor (2026) | CRM Academy — Odoo (2026) | Freelancing Skills — ITIDA &amp; EYouth (2026) | Gemini Certified Educator — Google (2025) | ICDL — Archplan Group (2022)</div>
+  <div class="pc-note"><b>Languages:</b> Arabic — Native | English — Professional Working Proficiency | French — Basic</div>
+  </div>
 </body>
 </html>
