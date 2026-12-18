@@ -109,9 +109,12 @@ h2{font-size:clamp(24px,3.2vw,36px);line-height:1.3;font-weight:800;margin:14px 
 .ref p{margin:8px 0 0;font-size:14.5px;color:var(--mut);line-height:1.8}
 /* tabs */
 .tabs{display:inline-flex;gap:6px;padding:6px;border:1px solid var(--line);border-radius:999px;background:rgba(16,24,32,.025);margin:26px 0 6px;flex-wrap:wrap}
-.tab{appearance:none;border:0;background:transparent;color:var(--mut);font-family:inherit;font-size:14.5px;font-weight:800;padding:10px 20px;border-radius:999px;cursor:pointer;transition:color .25s,background .25s}
+.tab{appearance:none;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-2);background:rgba(16,24,32,.02);color:var(--ink-2);font-family:inherit;font-size:14.5px;font-weight:800;padding:10px 18px;border-radius:999px;cursor:pointer;transition:color .25s,background .25s,border-color .25s}
+.tab svg{width:17px;height:17px;flex:0 0 auto}
+.tabs-hint{display:none;margin:10px 0 0;font-size:12.5px;color:var(--mut)}
+@media (max-width:760px){.tabs-hint{display:block}}
 .tab:hover{color:var(--ink-2)}
-.tab[aria-selected="true"]{background:linear-gradient(180deg,var(--amber-2),var(--amber));color:#1a1206}
+.tab[aria-selected="true"]{background:linear-gradient(180deg,var(--amber-2),var(--amber));color:#1a1206;border-color:transparent}
 .panel[hidden]{display:none}
 /* packages */
 .pkgs{display:grid;gap:16px;margin-top:22px;align-items:stretch}
@@ -418,7 +421,7 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
 
         <div class="opp rv">
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11a9 9 0 1 1 18 0v3a2 2 0 0 1-2 2h-2v-6h4M3 14h4v6H5a2 2 0 0 1-2-2v-4Z" stroke-linejoin="round"/></svg></span>
-          <div><h3>تسويق محسوب</h3><p>بدل ما تنشر وتستنى، محتوى منتظم على القناة اللي فيها ناس فعلاً، ومتابعة أسبوعية بتوقف اللي مش شغال.</p></div>
+          <div><h3>تسويق محسوب</h3><p>بدل ما تنشر وتستنى، محتوى منتظم على القناة اللي فيها ناس فعلاً، ومتابعة مستمرة بتوقف اللي مش شغال.</p></div>
         </div>
       </div>
 
@@ -458,10 +461,11 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
       </div>
 
       <div class="tabs rv" role="tablist" aria-label="أقسام الباقات">
-        <button class="tab" role="tab" id="tab-site" aria-controls="panel-site" aria-selected="true">الموقع</button>
-        <button class="tab" role="tab" id="tab-manage" aria-controls="panel-manage" aria-selected="false">إدارة الموقع</button>
-        <button class="tab" role="tab" id="tab-mkt" aria-controls="panel-mkt" aria-selected="false">التسويق</button>
+        <button class="tab" role="tab" id="tab-site" aria-controls="panel-site" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M3 9l1.6-5h14.8L21 9"/><path d="M4.5 9v11h15V9"/><path d="M9.5 20v-6h5v6"/></svg>الموقع</button>
+        <button class="tab" role="tab" id="tab-manage" aria-controls="panel-manage" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h5M15 17h5"/><circle cx="16" cy="7" r="2.2"/><circle cx="11" cy="17" r="2.2"/></svg>إدارة الموقع</button>
+        <button class="tab" role="tab" id="tab-mkt" aria-controls="panel-mkt" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M4 10.5v3.5l10 4.5V6L4 10.5z"/><path d="M14 8.5a4 4 0 0 1 0 7"/><path d="M7 14.5V19"/></svg>التسويق</button>
       </div>
+      <p class="tabs-hint">دوس على أي تاب من التلاتة تشوف باقات القسم ده</p>
 
       <div class="panel" id="panel-site" role="tabpanel" aria-labelledby="tab-site">
         <div class="pkgs pkgs--3">
@@ -613,10 +617,12 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
             <h3 class="name">تسويق نمو</h3>
             <p class="sub">حضور ثابت ومحتوى شهري على صفحاتك</p>
             <div class="price"><span class="now" data-p="mkt0">6,000</span><span class="cur">ج.م / شهر</span></div>
+            <p class="price-note">ميزانية الإعلان على العميل، ومش باخد منها حاجة</p>
             <ul>
               <li>خطة استراتيجية للصفحات: مين العميل، وإيه اللي بنقوله له</li>
               <li>خطة محتوى شهرية</li>
               <li>إدارة ٣ صفحات: فيسبوك، إنستجرام، وتيك توك</li>
+              <li>إعلانات على فيسبوك وإنستجرام جوه الميزانية اللي تحددها</li>
               <li>كتابة المحتوى والكابشن</li>
               <li>تقرير شهري بالأرقام: الوصول والتفاعل والاستفسارات</li>
             </ul>
@@ -625,13 +631,15 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
           <article class="pkg pkg--pick rv">
             <span class="tag">المستوى الأعلى من نفس الشغل</span>
             <h3 class="name">تسويق برو</h3>
-            <p class="sub">نفس الشغل بمستوى أعلى: تخطيط أسبوعي وتقرير مفصّل</p>
+            <p class="sub">نفس الشغل بمستوى أعلى وتفاصيل أعمق</p>
             <div class="price"><span class="now" data-p="mkt1">10,000</span><span class="cur">ج.م / شهر</span></div>
+            <p class="price-note">ميزانية الإعلان على العميل، ومش باخد منها حاجة</p>
             <ul>
               <li>كل اللي في تسويق نمو</li>
-              <li><b>تخطيط المحتوى أسبوع بأسبوع</b> بدل خطة شهرية واحدة</li>
+              <li><b>خطة المحتوى الشهرية بمستوى أعمق</b>: تفاصيل أكتر لكل بوست</li>
+              <li><b>إعلانات أكتر على نفس الميزانية</b>، بتوزيع أوسع</li>
               <li><b>صياغة أطول وأدق</b> للمحتوى والكابشن</li>
-              <li><b>مراجعة أسبوعية</b>: اللي شغال واللي مش شغال، وتعديل الخطة على أساسها</li>
+              <li><b>مراجعة مستمرة</b> لللي شغال واللي مش شغال، وتعديل الخطة على أساسها</li>
               <li>تقرير شهري مفصّل وقراءة الأرقام معاك، مش أرقام لوحدها</li>
             </ul>
             <div class="cta"><a class="btn btn--wa" data-wa="k2" href="https://wa.me/201018923563?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D8%AD%D9%85%D8%AF%D8%8C%20%D8%B4%D9%88%D9%81%D8%AA%20%D8%B9%D8%B1%D8%B6%20%D8%AA%D8%B1%D8%A7%D8%B3%D8%AA%20%D8%AC%D8%B1%D9%88%D8%A8%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%AA%D8%B3%D9%88%D9%8A%D9%82%20%D8%A8%D8%B1%D9%88%20%2810%2C000%20%D8%AC%D9%86%D9%8A%D9%87%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B4%D9%87%D8%B1%29" target="_blank" rel="noopener">عايز باقة تسويق برو</a></div>
@@ -644,10 +652,11 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
               <thead><tr><th>البند</th><th>تسويق نمو</th><th>تسويق برو</th></tr></thead>
               <tbody>
                 <tr><td>خطة استراتيجية للصفحات</td><td class="y">✓</td><td class="y">✓</td></tr>
-                <tr><td>خطة المحتوى</td><td>شهرية</td><td>أسبوع بأسبوع</td></tr>
+                <tr><td>خطة المحتوى</td><td>شهرية</td><td>شهرية بمستوى أعمق</td></tr>
                 <tr><td>إدارة الصفحات</td><td>٣ صفحات</td><td>٣ صفحات بمتابعة أعمق</td></tr>
                 <tr><td>المحتوى والكابشن</td><td class="y">✓</td><td>أطول وأدق</td></tr>
-                <tr><td>المتابعة</td><td>تقرير شهري</td><td>مراجعة أسبوعية + تقرير مفصّل</td></tr>
+                <tr><td>الإعلانات</td><td>جوه ميزانيتك</td><td>إعلانات أكتر على نفس الميزانية</td></tr>
+                <tr><td>المتابعة</td><td>تقرير شهري</td><td>تقرير مفصّل وقراءة الأرقام معاك</td></tr>
               </tbody>
             </table>
           </div>
@@ -656,7 +665,7 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
           الرد على تعليقات ورسايل العملاء سايبه لفريقك، وده اختيار مقصود مش حاجة ناقصة في الباقة: التفاصيل الفنية اللي العميل بيسأل عنها هي اللي بتقفل البيعة، وهي عند فريقك مش عندي. أنا بشتغل على المحتوى اللي بيجيب الاستفسار، وفريقك بيرد بالتفاصيل اللي بتخلّي العميل يشتري.
         </div>
         <div class="note rv" style="margin-top:18px">
-          التصوير والفيديو من عندك، وأنا اللي برتّب المحتوى وأكتب عليه وأظبطه وأنشره في ميعاده. القسمة واضحة من الأول: إنت بتوّفر المحتوى، وأنا برتّبه وأنشره.
+          الصور والفيديوهات إنت اللي بتجهّزها، على الأفكار اللي بنحددها في خطة المحتوى. أنا بنشرها بالكابشن المناسب وفي ميعادها. القسمة واضحة: التصوير عندك، والنشر والكابشن عندي.
         </div>
       </div>
     </div>
@@ -791,7 +800,7 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
           <p style="margin:8px 0 0;font-size:13.5px;color:var(--mut)">شورت ليست قصيرة: لو الحاجات دي موجودة، نبدأ على طول.</p>
           <ul class="list list--check" style="margin-top:14px">
             <li>صلاحية أدمن على صفحة فيسبوك وإنستجرام (وتيك توك لو عايز)</li>
-            <li>رابط صفحة الفيسبوك الصح بدل رابط «share»</li>
+            <li>صفحة الفيسبوك اللي هتشتغل عليها: <a href="https://www.facebook.com/Trustgroup9" target="_blank" rel="noopener">facebook.com/Trustgroup9</a></li>
             <li>قايمة أسعار محدّثة لكل منتج (أو الأسعار اللي تحب تظهرها)</li>
             <li>صور المنتجات والفيديوهات بأعلى جودة عندك</li>
             <li>بيانات الشركة: العنوان، المواعيد، وسياسة الاستبدال والضمان</li>
@@ -806,7 +815,7 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
             <li>الأسعار بالجنيه المصري.</li>
             <li>ميزانية الإعلانات واشتراك شوبيفاي والدومين على العميل، وأنا مش باخد عليهم أي فلوس.</li>
             <li>أي شغل بره الباقة بيتسعّر لوحده قبل ما يبدأ.</li>
-            <li>الصور والفيديوهات من عندك، وأنا برتّبها وأظبطها وأنشرها.</li>
+            <li>الصور والفيديوهات إنت اللي بتجهّزها على أفكار خطة المحتوى، وأنا بنشرها بالكابشن المناسب.</li>
           </ul>
         </div>
       </div>
