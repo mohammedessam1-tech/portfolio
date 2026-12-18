@@ -199,6 +199,23 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
 .list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:11px}
 .list li{position:relative;padding-right:24px;font-size:14.5px;color:var(--ink-2);line-height:1.75}
 .list li::before{content:"";position:absolute;right:0;top:10px;width:6px;height:6px;border-radius:50%;background:var(--copper)}
+.list--check li{padding-right:26px}
+.list--check li::before{content:"✓";top:0;width:auto;height:auto;border-radius:0;background:none;color:var(--amber);font-size:14px;font-weight:800}
+.excl{margin:20px 0 6px;border:1px solid rgba(242,160,61,.34);background:linear-gradient(180deg,rgba(242,160,61,.1),rgba(242,160,61,.03));border-radius:16px;padding:18px 20px}
+.excl .hd{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-weight:800;font-size:16px;color:var(--ink)}
+.excl .hd em{font-style:normal;font-size:11.5px;font-weight:700;letter-spacing:.06em;color:#0a0c0f;background:var(--amber);padding:3px 10px;border-radius:999px}
+.excl .items{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 0}
+.excl .items span{border:1px solid rgba(242,160,61,.35);background:rgba(242,160,61,.08);color:var(--amber-2);font-size:13.5px;font-weight:700;padding:5px 12px;border-radius:999px}
+.excl p{margin:12px 0 0;font-size:14px;color:var(--ink-2);line-height:1.8}
+.ladder{margin-top:18px;background:linear-gradient(180deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px}
+.ladder h3{margin:0;font-size:20px}
+.ladder .lsub{margin:6px 0 4px;font-size:13.5px;color:var(--mut)}
+.lrow{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:14px 0;border-bottom:1px dashed var(--line-2)}
+.lrow:last-of-type{border-bottom:0}
+.lrow .combo{font-size:14.5px;color:var(--ink-2)}
+.lrow .combo b{color:var(--ink)}
+.lrow .off{font-weight:800;color:var(--amber-2);font-size:15px;white-space:nowrap;background:rgba(242,160,61,.1);border:1px solid rgba(242,160,61,.3);border-radius:999px;padding:5px 14px}
+.ladder .fine{margin:12px 0 0;font-size:12.5px;color:var(--mut);line-height:1.8}
 /* footer */
 .foot{margin-top:76px;border-top:1px solid var(--line-2);padding:40px 0 46px;background:linear-gradient(180deg,rgba(255,255,255,.015),transparent)}
 .foot .wrap{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap;align-items:flex-start}
@@ -367,7 +384,7 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
       </div>
 
       <div class="note rv" style="margin-top:22px">
-        <b>حاجات مش قادر أشوفها من بره:</b> مبيعاتك الفعلية، وأرقام الإعلانات لو فيه، ومتى اتعمل الموقع، وتفاعل البوستات الفردية.
+        <b>حاجات مش قادر أشوفها من بره:</b> الأرقام اللي جوه حسابك، ومتى اتعمل الموقع، وتفاعل البوستات الفردية.
         كل اللي فوق متأكد منه من الصفحات نفسها، والباقي هحتاجه منك عشان نحدد الأولويات.
       </div>
     </div>
@@ -425,6 +442,12 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
         <p>تلات باقات للموقع، باقة لإدارة الموقع بعد التسليم، وباقتين تسويق. كل باقة مكتوب فيها كل حاجة بالتفصيل، ومفيش بند مخفي.</p>
       </div>
 
+      <div class="excl rv">
+        <div class="hd"><em>مهم</em> الأسعار اللي تحت مش فيها التلاتة دول:</div>
+        <div class="items"><span>ميزانية الإعلانات</span><span>اشتراك شوبيفاي</span><span>الدومين</span></div>
+        <p>التلاتة على العميل، وأنا مش باخد عليهم أي فلوس. وأي شغل بره الباقة بيتسعّر لوحده قبل ما يبدأ.</p>
+      </div>
+
       <div class="tabs rv" role="tablist" aria-label="أقسام الباقات">
         <button class="tab" role="tab" id="tab-site" aria-controls="panel-site" aria-selected="true">الموقع</button>
         <button class="tab" role="tab" id="tab-manage" aria-controls="panel-manage" aria-selected="false">إدارة الموقع</button>
@@ -450,6 +473,7 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
               <li>إعداد الشحن والدفع</li>
               <li>ربط دومين باسم تراست بدل رابط vercel</li>
               <li>إعداد SEO أساسي</li>
+              <li>الإنجليزي لغة الموقع الأساسية، والعربي على الصفحات الأساسية</li>
               <li>متابعة ٥ أيام بعد التسليم</li>
             </ul>
             <div class="giftbox">
@@ -465,7 +489,7 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
           <article class="pkg pkg--pick rv">
             <span class="tag">اللي أنصح بيه</span>
             <h3 class="name">الاحتراف</h3>
-            <p class="sub">موقع بيبيع فعلاً ويقيس كل حاجة</p>
+            <p class="sub">موقع بيبيع فعلاً ومظبوط من الأول</p>
             <div class="price"><span class="now" data-p="site1">6,000</span><span class="cur">ج.م</span></div>
             <p class="wasline">بدلًا من <s data-p="was1">8,000</s> ج.م</p>
             <p class="price-note">دفعة واحدة · المتجر باسمك بعد التسليم</p>
@@ -475,6 +499,7 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
               <li><b>صفحة منتج كاملة</b>: مواصفات، ماركة، وحدة البيع (لفة / متر / قطعة)، ضمان، ومنتجات مشابهة</li>
               <li>فلترة بالماركة والمقاس والنوع</li>
               <li>عروض وباقات بأسعار ظاهرة زي باقات اللمبات اللي عندك</li>
+              <li>الإنجليزي أساسي، والعربي كامل لكل الصفحات والمنتجات</li>
               <li>مراجعة تعديلات واحدة</li>
               <li>متابعة ٧ أيام بعد التسليم</li>
             </ul>
@@ -497,7 +522,7 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
             <p class="price-note">دفعة واحدة · المتجر باسمك بعد التسليم</p>
             <ul>
               <li>كل اللي في باقة الاحتراف</li>
-              <li><b>نسخة إنجليزية</b> للموقع</li>
+              <li>الإنجليزي أساسي، والعربي كامل مع مراجعة لغوية لكل صفحة</li>
               <li>صفحات ماركات: السويدي، لومة، كانيون، شنايدر</li>
               <li>صفحة مشاريع وأعمال سابقة</li>
               <li>كتالوج واتساب بيزنس مربوط بالمتجر</li>
@@ -527,10 +552,10 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
                 <tr><td>السعر</td><td class="y"><span class="chk"><span data-p="site0">4,000</span> ج.م</span></td><td class="y"><span class="chk"><span data-p="site1">6,000</span> ج.م</span></td><td class="y"><span class="chk"><span data-p="site2">10,000</span> ج.م</span></td></tr>
                 <tr><td>رفع الـ٧٧ منتج بأسمائهم الصح</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
                 <tr><td>سعر ظاهر على كل منتج</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
-                <tr><td>صفحة المنتج</td><td>أساسية</td><td>كاملة بمواصفات</td><td>كاملة + إنجليزي</td></tr>
+                <tr><td>صفحة المنتج</td><td>أساسية</td><td>كاملة بمواصفات</td><td>كاملة بمواصفات + ماركة</td></tr>
                 <tr><td>فلترة بالماركة والمقاس</td><td class="n">—</td><td class="y">✓</td><td class="y">✓</td></tr>
                 <tr><td>صفحات ماركات</td><td class="n">—</td><td class="n">—</td><td class="y">✓</td></tr>
-                <tr><td>نسخة إنجليزية</td><td class="n">—</td><td class="n">—</td><td class="y">✓</td></tr>
+                <tr><td>مستوى العربي</td><td>الصفحات الأساسية</td><td>كامل</td><td>كامل + مراجعة لغوية</td></tr>
                 <tr><td>كتالوج واتساب بيزنس</td><td class="n">—</td><td class="n">—</td><td class="y">✓</td></tr>
                 <tr><td>مراجعات التعديلات</td><td class="n">—</td><td>مراجعة</td><td>مراجعتين</td></tr>
                 <tr><td>متابعة بعد التسليم</td><td>٥ أيام</td><td>٧ أيام</td><td>١٠ أيام</td></tr>
@@ -554,6 +579,7 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
               <li>تجهيز العروض والبانرات الموسمية</li>
               <li>متابعة الطلبات والاستفسارات الجاية من الموقع وتوصيلها لك</li>
               <li>تعديلات المحتوى البسيطة (نص، صورة، ترتيب أقسام)</li>
+              <li>التحديثات بالعربي والإنجليزي على مستوى باقتك</li>
               <li>تقرير شهري: زيارات، استفسارات، وأكتر منتجات اتشافت</li>
             </ul>
             <div class="cta"><a class="btn btn--ghost" data-wa="m1" href="https://wa.me/201018923563?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D8%AD%D9%85%D8%AF%D8%8C%20%D8%B4%D9%88%D9%81%D8%AA%20%D8%B9%D8%B1%D8%B6%20%D8%AA%D8%B1%D8%A7%D8%B3%D8%AA%20%D8%AC%D8%B1%D9%88%D8%A8%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%282%2C500%20%D8%AC%D9%86%D9%8A%D9%87%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B4%D9%87%D8%B1%29" target="_blank" rel="noopener">عايز إدارة الموقع</a></div>
@@ -584,6 +610,7 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
               <li>إدارة صفحة فيسبوك وإنستجرام: النشر والرد على التعليقات والرسايل</li>
               <li>إدارة حملات فيسبوك وإنستجرام: الاستهداف، الإعلانات، والمتابعة</li>
               <li>كتابة الكابشن والهاشتاجات للمحتوى اللي تبعته</li>
+              <li>المحتوى والكابشن بالعربي والإنجليزي</li>
               <li>تقرير شهري بالأرقام: الوصول، التكلفة، والاستفسارات</li>
             </ul>
             <div class="cta"><a class="btn btn--ghost" data-wa="k1" href="https://wa.me/201018923563?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D8%AD%D9%85%D8%AF%D8%8C%20%D8%B4%D9%88%D9%81%D8%AA%20%D8%B9%D8%B1%D8%B6%20%D8%AA%D8%B1%D8%A7%D8%B3%D8%AA%20%D8%AC%D8%B1%D9%88%D8%A8%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%AA%D8%B3%D9%88%D9%8A%D9%82%20%D9%86%D9%85%D9%88%20%286%2C000%20%D8%AC%D9%86%D9%8A%D9%87%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B4%D9%87%D8%B1%29" target="_blank" rel="noopener">عايز باقة التسويق دي</a></div>
@@ -606,7 +633,7 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
           </article>
         </div>
         <div class="note rv" style="margin-top:18px">
-          الشغل في التسويق بيمشي على المحتوى اللي بتصوّره وتبعته. أنا مش بصور ومش بمنتج فيديو، ودي حاجة متفقين عليها من الأول.
+          التصوير والفيديو من عندك، وأنا اللي برتّب المحتوى وأكتب عليه وأظبطه وأنشره في ميعاده. القسمة واضحة من الأول: إنت بتوّفر المحتوى، وأنا برتّبه وأنشره.
         </div>
       </div>
     </div>
@@ -619,6 +646,15 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
         <h3>تحديث كامل لهويتك البصرية، جوه الاتفاق</h3>
         <p>لو الموقع وإدارة الموقع والتسويق اتعملوا مع بعض، هعمل لك تحديث كامل للهوية: لوجو، ألوان، خطوط، وشكل التطبيقات على المتجر وعلى السوشيال. مش بند زيادة في الفاتورة، ده جزء من الاتفاق نفسه.</p>
         <a class="btn btn--wa" data-wa="bundle" href="https://wa.me/201018923563" target="_blank" rel="noopener">كلمني في العرض المجمّع</a>
+      </div>
+
+      <div class="ladder rv">
+        <h3>ولو خدت التلاتة مع بعض: خصم على أول شهر</h3>
+        <p class="lsub">الموقع + إدارة الموقع + التسويق، في اتفاق واحد.</p>
+        <div class="lrow"><span class="combo"><b>التأسيس</b> + الإدارة + تسويق نمو</span><span class="off">خصم <span data-p="b0">1,000</span> ج.م</span></div>
+        <div class="lrow"><span class="combo"><b>الاحتراف</b> + الإدارة + تسويق نمو</span><span class="off">خصم <span data-p="b1">1,500</span> ج.م</span></div>
+        <div class="lrow"><span class="combo"><b>الشامل</b> + الإدارة + تسويق برو</span><span class="off">خصم <span data-p="b2">2,000</span> ج.م</span></div>
+        <p class="fine">الخصم على أول شهر واحد بس، ومرة واحدة مع بداية الاتفاق. بعد كده الشهور بتتحسب بسعرها العادي.</p>
       </div>
     </div>
   </section>
@@ -731,23 +767,25 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
       <div class="two">
         <div class="card rv">
           <h3>محتاج منك</h3>
-          <ul class="list" style="margin-top:14px">
-            <li>قايمة أسعار محدّثة لكل منتج (أو الأسعار اللي تحب تظهرها)</li>
-            <li>صور المنتجات بأعلى جودة عندك</li>
-            <li>اسم الدومين اللي تختاره، أو أختارلك أنا</li>
-            <li>بيانات الشركة: العنوان، المواعيد، وسياسة الاستبدال والضمان</li>
-            <li>صلاحية أدمن على صفحة فيسبوك وإنستجرام</li>
+          <p style="margin:8px 0 0;font-size:13.5px;color:var(--mut)">شورت ليست قصيرة: لو الحاجات دي موجودة، نبدأ على طول.</p>
+          <ul class="list list--check" style="margin-top:14px">
+            <li>صلاحية أدمن على صفحة فيسبوك وإنستجرام (وتيك توك لو عايز)</li>
             <li>رابط صفحة الفيسبوك الصح بدل رابط «share»</li>
+            <li>قايمة أسعار محدّثة لكل منتج (أو الأسعار اللي تحب تظهرها)</li>
+            <li>صور المنتجات والفيديوهات بأعلى جودة عندك</li>
+            <li>بيانات الشركة: العنوان، المواعيد، وسياسة الاستبدال والضمان</li>
+            <li>أي بيانات عندك عن المنتجات أو العملاء تقدر تبعتها</li>
+            <li>اسم الدومين اللي تختاره، أو أختارلك أنا</li>
+            <li>رؤيتك والهدف اللي عايز توصله من الموقع والسوشيال</li>
           </ul>
         </div>
         <div class="card rv">
           <h3>الشروط</h3>
           <ul class="list" style="margin-top:14px">
             <li>الأسعار بالجنيه المصري.</li>
-            <li>ميزانية الإعلانات واشتراك شوبيفاي والدومين على العميل.</li>
-            <li>مفيش وعد بأرقام مبيعات — الشغل مضمون في التنفيذ مش في النتيجة.</li>
-            <li>أي شغل بره الباقة بيتسعّر قبل ما يبدأ.</li>
-            <li>المحتوى (صور وفيديو) من عندك، وأنا بظبطه وأنشره.</li>
+            <li>ميزانية الإعلانات واشتراك شوبيفاي والدومين على العميل، وأنا مش باخد عليهم أي فلوس.</li>
+            <li>أي شغل بره الباقة بيتسعّر لوحده قبل ما يبدأ.</li>
+            <li>الصور والفيديوهات من عندك، وأنا برتّبها وأظبطها وأنشرها.</li>
           </ul>
         </div>
       </div>
@@ -800,14 +838,16 @@ var PRICES = {
   site:    [4000, 6000, 10000],   /* التأسيس / الاحتراف / الشامل */
   siteWas: [5000, 8000, 13000],   /* السعر المشطوب */
   manage:  2500,                  /* إدارة الموقع في الشهر */
-  mkt:     [6000, 10000]          /* تسويق نمو / تسويق برو في الشهر */
+  mkt:     [6000, 10000],         /* تسويق نمو / تسويق برو في الشهر */
+  bundle:  [1000, 1500, 2000]     /* خصم أول شهر: التأسيس / الاحتراف / الشامل */
 };
 (function(){
   var P=PRICES;
   function f(n){return Number(n).toLocaleString("en-US");}
   var map={site0:P.site[0],site1:P.site[1],site2:P.site[2],
            was0:P.siteWas[0],was1:P.siteWas[1],was2:P.siteWas[2],
-           manage:P.manage,mkt0:P.mkt[0],mkt1:P.mkt[1]};
+           manage:P.manage,mkt0:P.mkt[0],mkt1:P.mkt[1],
+           b0:P.bundle[0],b1:P.bundle[1],b2:P.bundle[2]};
   [].forEach.call(document.querySelectorAll("[data-p]"),function(el){
     var k=el.getAttribute("data-p");
     if(k in map) el.textContent=f(map[k]);
