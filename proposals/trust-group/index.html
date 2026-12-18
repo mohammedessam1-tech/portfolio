@@ -53,6 +53,11 @@ a{color:inherit;text-decoration:none}
 .topbar .btn{padding:10px 16px;font-size:14px}
 @media (max-width:720px){.topbar .wrap{height:62px;gap:10px}.brand img{height:26px}.brand .who{display:none}.topbar .btn{padding:9px 14px;font-size:13px}}
 .hero{position:relative;padding:72px 0 24px}
+.client{display:inline-flex;align-items:center;gap:14px;padding:7px 18px 7px 7px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.035)}
+.client img{width:56px;height:56px;border-radius:50%;background:#fff;object-fit:cover;flex:none}
+.cmeta{display:flex;flex-direction:column;line-height:1.4}
+.cname{font-size:14.5px;font-weight:800;color:var(--ink)}
+.csub{font-size:12px;color:var(--mut)}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.06em;color:var(--amber);border:1px solid rgba(242,160,61,.32);background:rgba(242,160,61,.07);padding:7px 14px;border-radius:999px}
 .eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 4px rgba(242,160,61,.16)}
 h1{font-size:clamp(30px,4.6vw,54px);line-height:1.22;font-weight:900;margin:22px 0 0;letter-spacing:-.01em}
@@ -142,6 +147,11 @@ h2{font-size:clamp(24px,3.2vw,36px);line-height:1.3;font-weight:800;margin:14px 
 .pkg .cta{margin-top:auto;padding-top:20px}
 .pkg .cta .btn{width:100%}
 .pkg .fine{margin:10px 0 0;font-size:12px;color:#6d7783;text-align:center;line-height:1.6}
+.bundle{position:relative;border:1px solid rgba(242,160,61,.42);border-radius:20px;padding:30px 28px;background:linear-gradient(135deg,rgba(242,160,61,.16),rgba(201,138,75,.05) 48%,rgba(255,255,255,.01));overflow:hidden}
+.bundle-tag{display:inline-block;font-size:12px;font-weight:800;color:#1a1206;background:linear-gradient(180deg,var(--amber-2),var(--amber));padding:5px 14px;border-radius:999px;margin-bottom:14px}
+.bundle h3{margin:0 0 10px;font-size:clamp(19px,2.4vw,25px);font-weight:900;line-height:1.4}
+.bundle p{margin:0;font-size:15px;color:var(--ink-2);line-height:1.85;max-width:70ch}
+.bundle .btn{margin-top:20px}
 /* comparison */
 .cmp-wrap{margin-top:22px;border:1px solid var(--line-2);border-radius:16px;overflow:hidden;background:rgba(255,255,255,.015)}
 .cmp-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
@@ -233,8 +243,14 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
 <main id="top">
   <section class="hero">
     <div class="wrap">
-      <span class="eyebrow"><i></i> عرض سعر · تراست جروب للتوريدات الكهربائية</span>
-      <h1>موقع جديد يبيع، <span class="hl">وإدارة</span>، وتسويق<br>من مكان واحد</h1>
+      <div class="client">
+        <img src="trust-logo.jpeg" alt="شعار تراست جروب للتوريدات الكهربائية" width="56" height="56">
+        <span class="cmeta">
+          <span class="cname">تراست جروب للتوريدات الكهربائية</span>
+          <span class="csub">عرض سعر · ديسمبر ٢٠٢٦</span>
+        </span>
+      </div>
+      <h1>مراجعة موقعك، <span class="hl">والباقات</span>، والأسعار</h1>
       <p class="lead">
         راجعت موقعك الحالي بنفسي، وصفحاتك على إنستجرام وتيك توك والفيسبوك، وقارنتهم بالموقعين اللي بعتهم لي.
         تحت هتلاقي اللي شفته بالأرقام، وبعده الباقات والأسعار وكل التفاصيل. مفيش كلام عام ومفيش أرقام من عندي.
@@ -381,10 +397,7 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 19h14" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <div><h3>دومين باسم تراست + كارت مشاركة</h3><p>لينك قصير محترم، ولما تتبعت صفحة منتج على واتساب تظهر بصورة وسعر مش بس رابط.</p></div>
         </div>
-        <div class="opp rv">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V9m5 10V5m5 14v-7m5 7V8" stroke-linecap="round"/></svg></span>
-          <div><h3>أرقام تشوفها</h3><p>بيكسل وتحليلات من أول يوم: تعرف كام واحد دخل، شاف إيه، وجالك منين، وتصرف على اللي بيجيب نتيجة.</p></div>
-        </div>
+
         <div class="opp rv">
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11a9 9 0 1 1 18 0v3a2 2 0 0 1-2 2h-2v-6h4M3 14h4v6H5a2 2 0 0 1-2-2v-4Z" stroke-linejoin="round"/></svg></span>
           <div><h3>تسويق محسوب</h3><p>بدل ما تنشر وتستنى، حملات على القناة اللي فيها ناس فعلاً، ومتابعة أسبوعية بتوقف اللي مش شغال.</p></div>
@@ -462,7 +475,6 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
               <li><b>صفحة منتج كاملة</b>: مواصفات، ماركة، وحدة البيع (لفة / متر / قطعة)، ضمان، ومنتجات مشابهة</li>
               <li>فلترة بالماركة والمقاس والنوع</li>
               <li>عروض وباقات بأسعار ظاهرة زي باقات اللمبات اللي عندك</li>
-              <li><b>بيكسل فيسبوك وGoogle Analytics</b> من أول يوم</li>
               <li>مراجعة تعديلات واحدة</li>
               <li>متابعة ٧ أيام بعد التسليم</li>
             </ul>
@@ -519,7 +531,6 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
                 <tr><td>فلترة بالماركة والمقاس</td><td class="n">—</td><td class="y">✓</td><td class="y">✓</td></tr>
                 <tr><td>صفحات ماركات</td><td class="n">—</td><td class="n">—</td><td class="y">✓</td></tr>
                 <tr><td>نسخة إنجليزية</td><td class="n">—</td><td class="n">—</td><td class="y">✓</td></tr>
-                <tr><td>بيكسل وتحليلات</td><td class="n">—</td><td class="y">✓</td><td class="y">✓</td></tr>
                 <tr><td>كتالوج واتساب بيزنس</td><td class="n">—</td><td class="n">—</td><td class="y">✓</td></tr>
                 <tr><td>مراجعات التعديلات</td><td class="n">—</td><td>مراجعة</td><td>مراجعتين</td></tr>
                 <tr><td>متابعة بعد التسليم</td><td>٥ أيام</td><td>٧ أيام</td><td>١٠ أيام</td></tr>
@@ -573,7 +584,6 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
               <li>إدارة صفحة فيسبوك وإنستجرام: النشر والرد على التعليقات والرسايل</li>
               <li>إدارة حملات فيسبوك وإنستجرام: الاستهداف، الإعلانات، والمتابعة</li>
               <li>كتابة الكابشن والهاشتاجات للمحتوى اللي تبعته</li>
-              <li>إعداد البيكسل وتتبع التحويلات</li>
               <li>تقرير شهري بالأرقام: الوصول، التكلفة، والاستفسارات</li>
             </ul>
             <div class="cta"><a class="btn btn--ghost" data-wa="k1" href="https://wa.me/201018923563?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D8%AD%D9%85%D8%AF%D8%8C%20%D8%B4%D9%88%D9%81%D8%AA%20%D8%B9%D8%B1%D8%B6%20%D8%AA%D8%B1%D8%A7%D8%B3%D8%AA%20%D8%AC%D8%B1%D9%88%D8%A8%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%AA%D8%B3%D9%88%D9%8A%D9%82%20%D9%86%D9%85%D9%88%20%286%2C000%20%D8%AC%D9%86%D9%8A%D9%87%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B4%D9%87%D8%B1%29" target="_blank" rel="noopener">عايز باقة التسويق دي</a></div>
@@ -598,6 +608,17 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
         <div class="note rv" style="margin-top:18px">
           الشغل في التسويق بيمشي على المحتوى اللي بتصوّره وتبعته. أنا مش بصور ومش بمنتج فيديو، ودي حاجة متفقين عليها من الأول.
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="bundle">
+    <div class="wrap">
+      <div class="bundle rv">
+        <span class="bundle-tag">لو خدت الخدمات مع بعض</span>
+        <h3>تحديث كامل لهويتك البصرية، جوه الاتفاق</h3>
+        <p>لو الموقع وإدارة الموقع والتسويق اتعملوا مع بعض، هعمل لك تحديث كامل للهوية: لوجو، ألوان، خطوط، وشكل التطبيقات على المتجر وعلى السوشيال. مش بند زيادة في الفاتورة، ده جزء من الاتفاق نفسه.</p>
+        <a class="btn btn--wa" data-wa="bundle" href="https://wa.me/201018923563" target="_blank" rel="noopener">كلمني في العرض المجمّع</a>
       </div>
     </div>
   </section>
@@ -645,12 +666,11 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
         <div class="card rv">
           <h3>الاشتراك الشهري</h3>
           <p>خطة Basic هي اللي بتناسب متجرك في البداية.</p>
-          <div class="cost"><span class="l">خطة Basic</span><span class="v">من 19 $<small>في الشهر</small></span></div>
+          <div class="cost"><span class="l">خطة Basic</span><span class="v">30 $<small>في الشهر</small></span></div>
           <div class="cost"><span class="l">نسبة مزود الدفع الخارجي</span><span class="v">2%<small>على كل عملية، لو مش شوبيفاي بيمنتس</small></span></div>
           <div class="cost"><span class="l">الدومين</span><span class="v">سنوي<small>باسمك وبفلوسك</small></span></div>
           <div class="note">
-            دي أسعار صفحة Shopify مصر النهاردة ١٨ ديسمبر ٢٠٢٦، وبتتغير. عندهم دلوقتي عرض: ٣ أيام تجربة مجانية، وبعدها ١ دولار لمدة ٣ شهور.
-            الاشتراك والرسوم والدومين على العميل، مش من ضمن الأجر، وأنا هتأكد السعر تاني يوم ما نبدأ.
+            الاشتراك والرسوم والدومين على العميل، مش من ضمن الأجر. أسعار شوبيفاي بتتغير، وأنا هتأكد السعر تاني يوم ما نبدأ.
           </div>
         </div>
         <div class="card rv">
@@ -799,7 +819,8 @@ var PRICES = {
     p3:"السلام عليكم محمد، شوفت عرض تراست جروب وعايز باقة الشامل للموقع ("+f(P.site[2])+" جنيه)",
     m1:"السلام عليكم محمد، شوفت عرض تراست جروب وعايز باقة إدارة الموقع ("+f(P.manage)+" جنيه في الشهر)",
     k1:"السلام عليكم محمد، شوفت عرض تراست جروب وعايز باقة تسويق نمو ("+f(P.mkt[0])+" جنيه في الشهر)",
-    k2:"السلام عليكم محمد، شوفت عرض تراست جروب وعايز باقة تسويق برو ("+f(P.mkt[1])+" جنيه في الشهر)"
+    k2:"السلام عليكم محمد، شوفت عرض تراست جروب وعايز باقة تسويق برو ("+f(P.mkt[1])+" جنيه في الشهر)",
+    bundle:"السلام عليكم محمد، شوفت عرض تراست جروب وعايز أعرف تفاصيل العرض المجمّع (الموقع + الإدارة + التسويق + الهوية البصرية)"
   };
   [].forEach.call(document.querySelectorAll("[data-wa]"),function(a){
     var k=a.getAttribute("data-wa");
