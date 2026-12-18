@@ -170,6 +170,7 @@ table.cmp td.y{color:var(--good)}
 table.cmp td.n{color:#5b6570}
 table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
 table.cmp.compact{min-width:0}
+table.cmp td small{display:block;font-size:11.5px;color:var(--mut);margin-top:3px;line-height:1.5;white-space:normal}
 @media (max-width:640px){table.cmp.compact{font-size:12.5px}table.cmp.compact th,table.cmp.compact td{padding:10px 8px}table.cmp.compact td:first-child{width:auto}}
 /* external costs */
 .ext{margin-top:20px;display:grid;grid-template-columns:1.15fr 1fr;gap:16px}
@@ -770,27 +771,21 @@ table.cmp.compact{min-width:0}
         <h2>شوبيفاي: إيه اللي هتدفعه ولمين</h2>
         <p>دي فلوس بتدفعها لشوبيفاي مش ليّا، وحبيت أوضحها قبل ما نبدأ عشان متتفاجئش.</p>
       </div>
-      <div class="ext">
-        <div class="card rv">
-          <h3>الاشتراك الشهري</h3>
-          <p>الاشتراك الشهري دلوقتي حوالي ٣٠ دولار في الشهر، وده رقم تقريبي: بيتغير حسب الخطة ودورة الفوترة والعروض المتاحة وقت الاشتراك. السعر النهائي بنأكده من حساب المتجر قبل التفعيل.</p>
-          <div class="cost"><span class="l">اشتراك شوبيفاي</span><span class="v">حوالي ٣٠ دولار / شهر<small>رقم تقريبي، بنأكده من حساب المتجر قبل التفعيل</small></span></div>
-          <div class="cost"><span class="l">نسبة مزود الدفع الخارجي</span><span class="v">2%<small>على كل عملية، لو مش شوبيفاي بيمنتس</small></span></div>
-          <div class="cost"><span class="l">رسوم معاملات شوبيفاي</span><span class="v">على العميل<small>لو استخدمت بوابة دفع خارجية، بتتحسب فوق رسوم البوابة نفسها</small></span></div>
-          <div class="cost"><span class="l">الدومين</span><span class="v">سنوي<small>باسمك وبفلوسك</small></span></div>
-          <div class="note">
-            الاشتراك والرسوم والدومين على العميل، مش من ضمن الأجر، وأنا مش باخد عليهم أي فلوس.
-          </div>
-        </div>
-        <div class="card rv">
-          <h3>إيه اللي مش من ضمن الأجر</h3>
-          <p>عشان الأرقام تبقى واضحة من الأول.</p>
-          <div class="cost"><span class="l">اشتراك شوبيفاي</span><span class="v">على العميل</span></div>
-          <div class="cost"><span class="l">الدومين السنوي</span><span class="v">على العميل</span></div>
-          <div class="cost"><span class="l">ميزانية الإعلانات</span><span class="v">على العميل<small>بتتدفع للمنصات مباشرة</small></span></div>
-          <div class="cost"><span class="l">أي تطبيق مدفوع تختاره</span><span class="v">على العميل</span></div>
+      <div class="cmp-wrap rv" style="margin-top:22px">
+        <div class="cmp-scroll">
+          <table class="cmp compact">
+            <thead><tr><th>البند</th><th>تقريبًا كام</th><th>مين بيدفع</th></tr></thead>
+            <tbody>
+              <tr><td>اشتراك شوبيفاي (باقة Basic)</td><td>حوالي ٣٠ دولار في الشهر<small>٢٩ على الفوترة السنوية، و٣٩ لو شهري</small></td><td>العميل</td></tr>
+              <tr><td>نسبة شوبيفاي على كل عملية، لو استخدمت بوابة دفع خارجية</td><td>٢٪ على Basic<small>و١٪ على Grow، وبتتحسب فوق رسوم البوابة نفسها</small></td><td>العميل</td></tr>
+              <tr><td>الدومين</td><td>١٠–١٥ دولار في السنة<small>حسب الاسم اللي تختاره</small></td><td>العميل</td></tr>
+              <tr><td>أي تطبيق مدفوع (اختياري)</td><td>حسب التطبيق<small>إنت اللي تختاره، ومش شرط</small></td><td>العميل</td></tr>
+              <tr><td>الثيم</td><td>مجاني</td><td>مفيش</td></tr>
+            </tbody>
+          </table>
         </div>
       </div>
+      <p class="fine">الأرقام دي تقريبية، والنهائي بنأكده على حسابك قبل التفعيل: سعر الاشتراك وقت الاشتراك، والنسبة حسب باقة شوبيفاي اللي تختارها. وأنا مش باخد على أي بند من دول أي فلوس.</p>
     </div>
   </section>
 
