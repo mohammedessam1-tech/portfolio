@@ -941,5 +941,42 @@ var PRICES = {
   });
 })();
 </script>
+
+<!-- open tracking: same ntfy stream + counters as the Al Motahida proposal. Silent, no visual change. -->
+<script>
+(function () {
+  try {
+    var NS = "https://ntfy.sh/almotahida-visits-9m4tq2xk7";
+    var CNT = "https://abacus.jasoncameron.dev/hit/almotahida-visits/";
+    var vid = "", first = 1, opens = 0;
+    try {
+      vid = localStorage.getItem("tg_vid") || "";
+      opens = parseInt(localStorage.getItem("tg_opens") || "0", 10) || 0;
+    } catch (e) {}
+    if (vid) { first = 0; } else {
+      vid = "v" + Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
+      try { localStorage.setItem("tg_vid", vid); } catch (e) {}
+    }
+    opens += 1;
+    try { localStorage.setItem("tg_opens", String(opens)); } catch (e) {}
+    var d = new Date(), off = -d.getTimezoneOffset();
+    var pad = function (n) { return (n < 10 ? "0" : "") + n; };
+    var local = d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()) +
+      "T" + pad(d.getHours()) + ":" + pad(d.getMinutes()) + ":" + pad(d.getSeconds()) +
+      (off >= 0 ? "+" : "-") + pad(Math.floor(Math.abs(off) / 60)) + ":" + pad(Math.abs(off) % 60);
+    var ref = "";
+    try { if (document.referrer) ref = new URL(document.referrer).host; } catch (e) {}
+    var day = "tg-d-" + d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+    var payload = JSON.stringify({
+      t: local, p: location.pathname, r: ref, l: navigator.language || "",
+      s: "trust-group", v: vid, o: opens, f: first
+    });
+    fetch(NS, { method: "POST", mode: "no-cors", body: payload, keepalive: true }).catch(function () {});
+    fetch(CNT + "opens-v1?t=" + Date.now(), { mode: "no-cors", cache: "no-store", keepalive: true }).catch(function () {});
+    fetch(CNT + "tg-v1?t=" + Date.now(), { mode: "no-cors", cache: "no-store", keepalive: true }).catch(function () {});
+    fetch(CNT + day + "?t=" + Date.now(), { mode: "no-cors", cache: "no-store", keepalive: true }).catch(function () {});
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>
