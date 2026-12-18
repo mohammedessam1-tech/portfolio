@@ -77,7 +77,8 @@ h2{font-size:clamp(24px,3.2vw,36px);line-height:1.3;font-weight:800;margin:14px 
 .group-label .dot{width:9px;height:9px;border-radius:2px;background:var(--amber);flex:none;transform:rotate(45deg)}
 .group-label .count{font-family:"Montserrat";font-size:12px;color:var(--mut);font-weight:700}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-@media (max-width:980px){.grid3{grid-template-columns:repeat(2,1fr)}}
+.grid2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:980px){.grid3{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}}
 @media (max-width:640px){.grid3{grid-template-columns:1fr}.pcard{padding:17px 17px 15px}.pcard p{font-size:14px;line-height:1.7}.sec{padding:48px 0 6px}.pkg{padding:22px 18px}}
 .pcard{position:relative;background:linear-gradient(180deg,rgba(22,28,36,.9),rgba(18,23,29,.9));border:1px solid var(--line-2);border-radius:14px;padding:20px 20px 18px;transition:border-color .3s var(--ease),transform .3s var(--ease),background .3s}
 .pcard:hover{border-color:rgba(242,160,61,.34);transform:translateY(-2px)}
@@ -259,8 +260,8 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
         <p>كل نقطة تحت شفتها بنفسي على الموقع أو على صفحاتك، ومكتوب جنبها الدليل. مفيش حاجة من دول تخمين.</p>
       </div>
 
-      <div class="group-label rv"><span class="dot"></span> المنتجات والأسعار <span class="count">6</span></div>
-      <div class="grid3">
+      <div class="group-label rv"><span class="dot"></span> المنتجات والأسعار <span class="count">4</span></div>
+      <div class="grid3 grid2">
         <article class="pcard rv">
           <span class="idx">01</span>
           <h3>٧٣ منتج من ٧٧ من غير سعر</h3>
@@ -270,106 +271,82 @@ table.cmp td .chk{display:inline-flex;align-items:center;gap:6px}
         <article class="pcard rv">
           <span class="idx">02</span>
           <h3>أسعار جوّه اسم المنتج مش في خانة السعر</h3>
-          <p>لوحات مكتوب في اسمها 1850 و2020ج و1575ج و670ج و950ج و1120ج و1000ج و655ج و1505ج و1650ج. السعر موجود، بس مش في مكانه، فمش بيتفلتر ولا بيترتب ولا بيظهر كسعر.</p>
+          <p>لوحات مكتوب في اسمها 1850 و2020ج و1575ج و670ج و950ج و1120ج و1000ج و655ج و1505ج و1650ج. السعر موجود بس مش في مكانه، فمش بيتفلتر ولا بيترتب ولا بيظهر كسعر.</p>
           <span class="fact">10 منتجات</span>
         </article>
         <article class="pcard rv">
           <span class="idx">03</span>
-          <h3>أسماء جاية من اسم الصورة</h3>
-          <p>فيه منتجات باسم «41i5bpVnTcL» و«images (22)» و«images (23)» و«images (24)» و«images (26)» و«SchneiderActassiCAT6UTPshowcase-5»، ومنتج مميز اسمه «الخلفيه».</p>
+          <h3>أسماء من الصور ونصوص المورد زي ما هي</h3>
+          <p>منتجات باسم «41i5bpVnTcL» و«images (22)» و«SchneiderActassi…» و«الخلفيه»، وسطور زي «سلك نحاس CU _ PVC مجدول» بشرطات سفلية و«وررم» بدل «وورم».</p>
           <span class="fact">7 أسماء</span>
         </article>
         <article class="pcard rv">
           <span class="idx">04</span>
-          <h3>نصوص المورد زي ما هي</h3>
-          <p>«سلك نحاس CU _ PVC مجدول _ شعر 1.5مم» بشرطات سفلية بدل مسافات، و«وررم» بدل «وورم» في أكتر من منتج، وشرطة ساقطة في آخر اسم زي «عداد السويدي اسكرا مباشر احادي_».</p>
-          <span class="fact">في أغلب المنتجات</span>
-        </article>
-        <article class="pcard rv">
-          <span class="idx">05</span>
-          <h3>صفحة المنتج فاضية</h3>
-          <p>اسم وصورة و«اسأل عن السعر». مفيش وصف، ولا ماركة، ولا وحدة البيع (لفة / متر / قطعة)، ولا ضمان، ولا مقاس أو لون تختار منه.</p>
-          <span class="fact">صفحة p-044 نموذج</span>
-        </article>
-        <article class="pcard rv">
-          <span class="idx">06</span>
-          <h3>فلترة بالتصنيف بس</h3>
-          <p>مفيش فلتر ماركة ولا مقاس ولا نوع، والماركة هي اللي بيشتري بيها الناس: السويدي، لومة، كانيون، شنايدر. كمان مفيش تقسيم بين سكني وتجاري ومشاريع.</p>
-          <span class="fact">7 تصنيفات</span>
+          <h3>صفحة المنتج فاضية، والفلترة بالتصنيف بس</h3>
+          <p>اسم وصورة و«اسأل عن السعر»: مفيش وصف ولا ماركة ولا وحدة بيع (لفة / متر / قطعة) ولا ضمان، ومفيش فلتر ماركة أو مقاس مع إن الماركة هي اللي بيشتري بيها الناس.</p>
+          <span class="fact">صفحة p-044</span>
         </article>
       </div>
 
-      <div class="group-label rv"><span class="dot"></span> الموقع والظهور <span class="count">7</span></div>
+      <div class="group-label rv"><span class="dot"></span> الموقع والظهور <span class="count">6</span></div>
       <div class="grid3">
         <article class="pcard rv">
-          <span class="idx">07</span>
+          <span class="idx">05</span>
           <h3>الموقع على رابط vercel مش دومين باسمك</h3>
           <p>trust-electric-app.vercel.app. رابط طويل بيتقفل في الواتساب، ومش بيوحي إن ده شركة توريدات بتتعامل بالملايين.</p>
           <span class="fact">vercel.app</span>
         </article>
         <article class="pcard rv">
-          <span class="idx">08</span>
-          <h3>مفيش خريطة للموقع</h3>
-          <p>ملف sitemap.xml بيرجّع صفحة الموقع نفسها مش خريطة. يعني جوجل مش عنده قايمة بصفحات الـ٧٧ منتج عشان يزورها.</p>
-          <span class="fact">sitemap.xml</span>
-        </article>
-        <article class="pcard rv">
-          <span class="idx">09</span>
-          <h3>كل الصفحات بنفس العنوان وبدون صورة مشاركة</h3>
-          <p>عنوان واحد ووصف واحد لكل صفحة، ومفيش صورة مشاركة. لما حد يبعت لينك منتج على واتساب أو فيسبوك، مفيش كارت فيه صورة وسعر يشد العين.</p>
+          <span class="idx">06</span>
+          <h3>عنوان واحد لكل صفحة، ومفيش خريطة ولا صورة مشاركة</h3>
+          <p>ملف sitemap.xml بيرجّع صفحة الموقع نفسها، وكل الصفحات بنفس العنوان والوصف، ومفيش صورة مشاركة: لما حد يبعت لينك منتج على واتساب مفيش كارت بصورة وسعر.</p>
           <span class="fact">0 og:image</span>
         </article>
         <article class="pcard rv">
-          <span class="idx">10</span>
+          <span class="idx">07</span>
           <h3>روابط المنتجات أرقام</h3>
           <p>المنتج رابطـه /products/p-044 بدل اسمه. رابط مش بيقول حاجة، ومش بيتشاف في البحث، وصعب يتبعت لحد.</p>
           <span class="fact">p-001 → p-074</span>
         </article>
         <article class="pcard rv">
-          <span class="idx">11</span>
+          <span class="idx">08</span>
           <h3>مفيش سياسات ولا عنوان ولا مواعيد</h3>
           <p>مفيش سياسة استبدال ولا شحن ولا ضمان، ومفيش عنوان ولا مواعيد عمل. العميل اللي هيشتري بمبلغ محترم مش لاقي حاجة يطمن بيها.</p>
           <span class="fact">0 صفحات سياسات</span>
         </article>
         <article class="pcard rv">
-          <span class="idx">12</span>
+          <span class="idx">09</span>
           <h3>مفيش أي تتبع على الموقع</h3>
           <p>لا بيكسل ولا Google Analytics. يعني مش عارف مين دخل، ولا إيه اللي شافه، ومفيش طريقة تشغّل إعلان مستهدف أو تعيد استهداف حد زار الموقع.</p>
           <span class="fact">0 أدوات قياس</span>
         </article>
         <article class="pcard rv">
-          <span class="idx">13</span>
+          <span class="idx">10</span>
           <h3>الفوتر باسم مطوّر تاني</h3>
-          <p>مكتوب في آخر كل صفحة «تصميم وتطوير Amr Mohamed» بلينك لموقع شخصي، وده أول حاجة العميل بيشوفها بعد ما يتصفح.</p>
+          <p>مكتوب في آخر كل صفحة «تصميم وتطوير Amr Mohamed» بلينك لموقع شخصي، وده آخر حاجة العميل بيشوفها قبل ما يقفل الموقع.</p>
           <span class="fact">footer</span>
         </article>
       </div>
 
-      <div class="group-label rv"><span class="dot"></span> السوشيال <span class="count">4</span></div>
+      <div class="group-label rv"><span class="dot"></span> السوشيال <span class="count">3</span></div>
       <div class="grid3">
         <article class="pcard rv">
-          <span class="idx">14</span>
+          <span class="idx">11</span>
           <h3>إنستجرام معكوس</h3>
           <p>٤٨٠ متابع، وبتتابع ١٦٤٨. نسبة معكوسة في حساب شركة، و١٩ بوست بس على الحساب كله.</p>
           <span class="fact">480 · 1,648 · 19</span>
         </article>
         <article class="pcard rv">
-          <span class="idx">15</span>
+          <span class="idx">12</span>
           <h3>فيسبوك واقف</h3>
           <p>٥٢ متابع، الصفحة من غير أي تقييمات، وآخر بوست ٧ ديسمبر. الصفحة موجودة بس مش بتشتغل.</p>
           <span class="fact">52 متابع</span>
         </article>
         <article class="pcard rv">
-          <span class="idx">16</span>
-          <h3>تيك توك أقوى قناة عندك</h3>
-          <p>٧١٤ متابع و٦٥٠ لايك، ومكتوب في البايو «محتوى هادف كوميدي بالـ AI». دي القناة اللي فيها حركة فعلاً، ولسه محتاجة إعلانات ومحتوى بيبيع.</p>
+          <span class="idx">13</span>
+          <h3>تيك توك أقوى قناة، وإنستجرام مش موصول بالموقع</h3>
+          <p>تيك توك فيه ٧١٤ متابع و٦٥٠ لايك، وده أقوى من الباقي. والموقع بيوصّل فيسبوك وتيك توك بس، ورابط الفيسبوك رابط «share» مش رابط الصفحة.</p>
           <span class="fact">714 · 650</span>
-        </article>
-        <article class="pcard rv">
-          <span class="idx">17</span>
-          <h3>إنستجرام مش موصول من الموقع</h3>
-          <p>صفحة «تواصل معنا» بتوصّل فيسبوك وتيك توك بس. والفيسبوك نفسه رابط «share» مش رابط الصفحة، فمش بيوصّل لصفحة بشكل مباشر.</p>
-          <span class="fact">2 / 3 قنوات</span>
         </article>
       </div>
 
