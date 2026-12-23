@@ -107,6 +107,12 @@ h1 em{font-style:normal;color:var(--green)}
 .pkg .pick{margin-top:auto;padding-top:16px}
 .pkg .pick .btn{width:100%;font-size:14px;padding:11px 14px}
 .pkg--star{border-color:var(--green);box-shadow:0 0 0 1px var(--green) inset,0 26px 50px -40px rgba(20,107,71,.9)}
+.extra{margin-top:16px;background:var(--panel);border:1px solid var(--green-line);border-radius:var(--radius);padding:18px 20px;display:flex;gap:16px;align-items:flex-start;box-shadow:var(--shadow)}
+.extra .chip{font-family:"IBM Plex Mono",monospace;font-size:15px;font-weight:600;color:#fff;background:var(--green);border-radius:10px;padding:9px 12px;white-space:nowrap;flex:none;line-height:1.2;text-align:center}
+.extra .chip small{display:block;font-family:"IBM Plex Sans Arabic",sans-serif;font-size:10.5px;font-weight:500;opacity:.85;margin-top:2px}
+.extra h4{margin:0 0 4px;font-size:15.5px}
+.extra p{margin:0;font-size:14.5px;color:var(--ink-2);line-height:1.65}
+@media (max-width:600px){.extra{flex-direction:column;gap:10px}}
 .pkg .flag{position:absolute;top:-11px;right:16px;background:var(--green);color:#fff;font-size:11px;font-weight:600;padding:4px 10px;border-radius:999px}
 @media (max-width:900px){.pk{grid-template-columns:1fr}.pkg .sub{min-height:0}}
 .tblwrap{margin-top:24px;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);overflow:hidden;box-shadow:var(--shadow)}
@@ -280,6 +286,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
           <li>إنشاء المتجر على إيزي أوردرز باسمه</li>
           <li>الرئيسية: بانر، أقسام، وشبكة منتجات</li>
           <li>صفحة منتج: صور، سعر، وصف، وزرار شراء</li>
+          <li>إدخال <b>10 منتجات</b>: صور، أسعار، ووصف</li>
           <li>إعدادات الشحن والدفع: عند الاستلام، إنستاباي، المحافظ</li>
           <li>صفحات الاسترجاع والشحن والخصوصية والشروط</li>
           <li>ربط الدومين بالمتجر</li>
@@ -301,6 +308,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
         <ul>
           <li class="all">كل اللي في التأسيس</li>
           <li>صفحة منتج بشكل المرجع: سعر مشطوب، خصم، عدّاد، وشريط شراء ثابت</li>
+          <li>إدخال <b>20 منتج</b></li>
           <li>بانرات المنتجات من صورك (بدون تصوير)</li>
           <li>شريط إعلان فوق المتجر</li>
           <li>اسم المتجر ووصفه وبيانات التواصل مضبوطين</li>
@@ -321,6 +329,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
         <div class="price"><span class="was">6,000</span><span class="now">4,000</span><span class="cur">جنيه</span></div>
         <ul>
           <li class="all">كل اللي في الاحتراف</li>
+          <li>إدخال <b>كل منتجاتك (30)</b></li>
           <li>بانرات لكل منتجات المتجر، مش أول منتج بس</li>
           <li>باكدجات وعروض داخل المتجر (قطعتين بسعر أوفر)</li>
           <li>صفحة هبوط جاهزة لأي حملة</li>
@@ -335,7 +344,13 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
         <div class="pick"><a class="btn btn--ghost js-pick" data-pkg="الشامل" data-price="4,000" href="#">اختار الشامل</a></div>
       </article>
     </div>
-    <p class="tblhint">جدول المقارنة بيتحرك يمين وشمال، وعمود البنود ثابت.</p>
+    <div class="extra rv">
+      <div class="chip">100 ج<small>للمنتج</small></div>
+      <div>
+        <h4>منتجات زيادة عن الباقة</h4>
+        <p>عدد المنتجات داخل كل باقة مكتوب فوق. لو عندك منتجات أكتر من اللي في الباقة اللي هتختارها، عندك اختيارين: أضيفها أنا بـ100 جنيه للمنتج (صور، سعر، ووصف)، أو تضيفها إنت من لوحة التحكم من غير أي تكلفة — والطريقة هتكون في التسليم.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -345,6 +360,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
       <span class="tag"><b>04</b> المقارنة</span>
       <h2>الفرق بين التلاتة في سطر واحد.</h2>
     </div>
+    <p class="tblhint">جدول المقارنة بيتحرك يمين وشمال، وعمود البنود ثابت.</p>
     <div class="tblwrap rv">
       <div class="tblscroll">
         <table>
@@ -354,6 +370,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
           <tbody>
             <tr><th>إنشاء المتجر والرئيسية والأقسام</th><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
             <tr><th>صفحة منتج أساسية</th><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+            <tr><th>عدد المنتجات المدخلة</th><td class="p">10</td><td class="p">20</td><td class="p">30</td></tr>
             <tr><th>الشحن والدفع والصفحات والدومين</th><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
             <tr><th>صفحة منتج بشكل المرجع (عدّاد وشريط شراء)</th><td>—</td><td class="y">✓</td><td class="y">✓</td></tr>
             <tr><th>بانرات المنتجات</th><td>—</td><td>أول منتج</td><td>كل المنتجات</td></tr>
@@ -463,7 +480,8 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
         <li>المتجر الجديد منفصل عن المتجر الحالي: اسم مختلف، صفحات مختلفة، وإعدادات لوحدها.</li>
         <li>التحسينات على المتجر الحالي بسيطة ومحدودة، مش إعادة بناء ولا تغيير في شكله العام.</li>
         <li>البانرات بتتعمل من صورك، ومفيش تصوير أو فيديو داخل الشغل.</li>
-        <li>إضافة المنتجات ورفع الصور وتحديث الأسعار والمخزون من فريقك بعد التسليم.</li>
+        <li>المنتجات الزيادة عن الباقة: 100 جنيه للمنتج لو أنا اللي أضيفه، أو تضيفها إنت من لوحة التحكم مجانًا.</li>
+        <li>تحديث الأسعار والمخزون وإضافة منتجات جديدة بعد التسليم من فريقك.</li>
         <li>آراء العملاء اللي بتتحط في المتجر لازم تكون حقيقية — مفيش آراء مصطنعة.</li>
         <li>مفيش ضمان أرقام مبيعات أو نسبة تحويل بعينها؛ اللي بتضمنه هو الشغل نفسه وطريقته.</li>
         <li>أي شغل خارج نطاق الباقة بيتسعّر لوحده وبموافقة قبل ما يبدأ.</li>
