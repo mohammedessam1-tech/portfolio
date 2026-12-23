@@ -81,17 +81,6 @@ h1 em{font-style:normal;color:var(--green)}
 .cards4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
 @media (max-width:1040px){.cards4{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){.cards4{grid-template-columns:1fr}}
-.lbl-bnr{margin-top:22px;font-size:12.5px;font-weight:600;color:var(--mut);letter-spacing:.04em}
-.bnr{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
-.bnr .b{position:relative;border-radius:14px;overflow:hidden;min-height:180px;display:flex;flex-direction:column;justify-content:center;padding:20px 18px;color:#fff;box-shadow:0 18px 34px -30px rgba(29,22,17,.8)}
-.bnr .b::before{content:"";position:absolute;inset:0;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.07) 0 10px,rgba(255,255,255,0) 10px 20px);opacity:.9}
-.bnr .b>*{position:relative}
-.bnr .b1{background:linear-gradient(150deg,#8d3d1b,#c1703c)}
-.bnr .b2{background:linear-gradient(150deg,#5d6b4b,#8a9a72)}
-.bnr .b3{background:linear-gradient(150deg,#7d4a2a,#b98450)}
-.bnr .bt{font-family:"Cairo",sans-serif;font-weight:800;font-size:25px;line-height:1.25}
-.bnr .bs{font-size:12.5px;opacity:.92;margin-top:5px;line-height:1.5}
-@media (max-width:820px){.bnr{grid-template-columns:1fr}}
 @media (max-width:820px){.cards3{grid-template-columns:1fr}}
 .refs{margin-top:26px;display:grid;gap:10px}
 .refs .row{display:flex;gap:14px;align-items:flex-start;background:var(--panel);border:1px solid var(--line-2);border-radius:13px;padding:14px 16px}
@@ -247,7 +236,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
     <div class="path rv">
       <div class="lbl">مسار الشراء اللي بنبنيه</div>
       <ol>
-        <li><span class="dot">1</span><div><div class="st">يشوف</div><div class="sd">بانر واضح، عرض في وشه</div></div></li>
+        <li><span class="dot">1</span><div><div class="st">يشوف</div><div class="sd">عرض واضح في وشه</div></div></li>
         <li><span class="dot">2</span><div><div class="st">يفهم</div><div class="sd">سعر وشحن وجواب لكل سؤال</div></div></li>
         <li><span class="dot">3</span><div><div class="st">يطلب</div><div class="sd">خطوتين، من غير تسجيل</div></div></li>
         <li><span class="dot">4</span><div><div class="st">يرجع</div><div class="sd">متابعة وتقييم بعد الطلب</div></div></li>
@@ -263,13 +252,13 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
     <div class="sec-head rv">
       <span class="tag"><b>01</b> المتجر الجديد</span>
       <h2>متجر أغطية أبواب، جديد من الأول.</h2>
-      <p>المتجر الجديد بيتبني من الصفر على إيزي أوردرز، لمنتج غلاف باب الغرفة: قماش مطبوع بيتلبس على الباب من غير مسامير ولا لزق، قابل للغسل، والعميل يختار تصميم كل قطعة من 6 تصميمات. الصور والنصوص والصفحة هتتكلم بلغة المنتج ده — مش كلام عام يصلح لأي متجر.</p>
+      <p>المتجر الجديد بيتبني من الصفر على إيزي أوردرز، لمنتج غلاف باب الغرفة: قماش مطبوع بيتلبس على الباب من غير مسامير ولا لزق، قابل للغسل، والعميل يختار تصميم كل قطعة من 6 تصميمات. النصوص وترتيب الصفحة والصفحات كلها هتتعمل على المنتج ده — مش كلام عام يصلح لأي متجر.</p>
     </div>
     <div class="cards4">
       <div class="card rv">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M15 12h.01"/></svg></div>
-        <h3>الغلاف على باب حقيقي</h3>
-        <p>صور الغلاف وهو متلبّس على باب في أوضة، مقفول ومفتوح، مش صورة سايبة على خلفية بيضا.</p>
+        <h3>صفحة منتج كاملة</h3>
+        <p>عنوان، صورك، وصف واضح، خيار التصميم، السعر، وزرار الشراء — كل حاجة في مكان واحد.</p>
       </div>
       <div class="card rv">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h10M4 18h7"/></svg></div>
@@ -287,12 +276,6 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
         <p>معاينة عند الاستلام، وسياسة استرجاع مكتوبة وواضحة في صفحة المنتج وفي صفحات المتجر.</p>
       </div>
     </div>
-    <div class="lbl-bnr rv">شكل البانرات اللي هتتعمل للمنتج</div>
-    <div class="bnr">
-      <div class="b b1 rv"><div class="bt">بيتلبس في ثانية</div><div class="bs">من غير مسامير ولا لزق، ولا خرم في الباب</div></div>
-      <div class="b b2 rv"><div class="bt">قماش مطبوع</div><div class="bs">قابل للغسل، وبيتقفل على الباب عادي</div></div>
-      <div class="b b3 rv"><div class="bt">6 تصميمات</div><div class="bs">العميل يختار اللي يعجبه لكل قطعة</div></div>
-    </div>
     <div class="note rv"><b>ملاحظة:</b> موقع كتبي متجر كتب وموسوعات، والمتجر الجديد لأغطية الأبواب — كل واحد في حاله، ومفيش كتالوج بيتنقل من واحد للتاني. اللي بنعمله في موقع كتبي جوه الباقة التالتة تحسينات بسيطة على شكله بس.</div>
   </div>
 </section>
@@ -308,8 +291,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
       <div class="row rv"><span class="n">1</span><div class="t">شريط فوق بيطمّن الزائر<span>زي «معاينة عند الاستلام لضمان جودة المنتج» — أول حاجة يشوفها قبل أي حاجة تانية.</span></div></div>
       <div class="row rv"><span class="n">2</span><div class="t">صفحة منتج فيها عرض وسعر وشوية إلحاح<span>سعر مشطوب، نسبة الخصم، «فقط متبقي عدد محدود»، عدّاد للوقت، و«عدد بيشاهد المنتج الآن».</span></div></div>
       <div class="row rv"><span class="n">3</span><div class="t">شريط شراء ثابت تحت<span>مهما الزائر نزل في الصفحة، زرار الشراء والسعر قدامه — مش بيرجع يدور عليهم.</span></div></div>
-      <div class="row rv"><span class="n">4</span><div class="t">بانرات بتشرح المنتج<span>صور مكتوب عليها الفايدة والسعر والاستخدام، مش صورة منتج سايبة تتكلم لوحدها.</span></div></div>
-      <div class="row rv"><span class="n">5</span><div class="t">إحساس إن المتجر شغّال<span>تنبيه «فلان اشترى المنتج ده قبل كام دقيقة»، وأقسام واضحة في الهيدر.</span></div></div>
+      <div class="row rv"><span class="n">4</span><div class="t">إحساس إن المتجر شغّال<span>تنبيه «فلان اشترى المنتج ده قبل كام دقيقة»، وأقسام واضحة في الهيدر.</span></div></div>
     </div>
     <div class="note rv"><b>ملاحظة:</b> المرجع للشكل مش للمنتج. الاتنين على نفس المنصة وبنفس الأدوات، والفرق في الشغل على الصور والنصوص وترتيب الصفحة.</div>
   </div>
@@ -334,10 +316,10 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
         <div class="price"><span class="was">2,500</span><span class="now">1,500</span><span class="cur">جنيه</span></div>
         <ul>
           <li>تجهيز المتجر على إيزي أوردرز باسمك</li>
-          <li>الرئيسية: بانر، أقسام، وشبكة منتجات</li>
-          <li>صفحة منتج: صور، سعر، وصف، وزرار شراء</li>
-          <li>إدخال <b>10 منتجات</b>: صور، أسعار، ووصف</li>
-          <li>إعدادات الشحن والدفع: عند الاستلام، إنستاباي، المحافظ</li>
+          <li>الرئيسية: صورة غلاف، أقسام، وشبكة منتجات</li>
+          <li>صفحة منتج أساسية</li>
+          <li>إدخال <b>10 منتجات</b></li>
+          <li>تظبيط إعدادات الدفع وإعدادات الشحن</li>
           <li>صفحات الاسترجاع والشحن والخصوصية والشروط</li>
           <li>ربط الدومين بالمتجر</li>
           <li>اختبار طلب كامل من الموبايل</li>
@@ -354,16 +336,18 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
         <span class="flag">أقرب حل لطلبك</span>
         <div class="no">02</div>
         <h3>الاحتراف</h3>
-        <p class="sub">صفحة منتج وبنرات بشكل المرجع.</p>
+        <p class="sub">صفحة منتج بشكل المرجع، وصفحات زيادة.</p>
         <div class="price"><span class="was">3,500</span><span class="now">2,500</span><span class="cur">جنيه</span></div>
         <ul>
-          <li class="all">كل اللي في التأسيس</li>
-          <li>صفحة منتج بشكل المرجع: سعر مشطوب، خصم، عدّاد، وشريط شراء ثابت</li>
+          <li class="all">كل اللي في التأسيس، وزيادة:</li>
+          <li>صفحة منتج بشكل المرجع</li>
           <li>إدخال <b>كل منتجاتك (30)</b></li>
-          <li>بانرات المنتجات من صورك (بدون تصوير)</li>
+          <li>صفحة أسئلة شائعة</li>
+          <li>قسم تقييمات</li>
+          <li>تحسين شكل الأقسام الموجودة</li>
           <li>شريط إعلان فوق المتجر</li>
-          <li>اسم المتجر ووصفه وبيانات التواصل مضبوطين</li>
-          <li>شرائط ثقة: شحن، استرجاع، دفع عند الاستلام</li>
+          <li>اسم المتجر ووصفه وبيانات التواصل</li>
+          <li>شرائط ثقة</li>
           <li>تحسين سرعة الصفحة على الموبايل</li>
         </ul>
         <div class="supbox"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><p><b>5 أيام متابعة بعد التسليم</b> — تعديلات بسيطة على اللي اتعمل في المتجر.</p></div>
@@ -380,14 +364,14 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
         <p class="sub">المتجر كله + تحسينات على موقع كتبي.</p>
         <div class="price"><span class="was">6,000</span><span class="now">4,000</span><span class="cur">جنيه</span></div>
         <ul>
-          <li class="all">كل اللي في الاحتراف</li>
-          <li>إدخال <b>كل منتجاتك (30)</b></li>
-          <li>بانرات لكل منتجات المتجر، مش أول منتج بس</li>
-          <li>باكدجات وعروض داخل المتجر (قطعتين بسعر أوفر)</li>
+          <li class="all">كل اللي في الاحتراف، وزيادة:</li>
+          <li>باكدجات وعروض داخل المتجر</li>
           <li>صفحة هبوط جاهزة لأي حملة</li>
-          <li>قسم تقييمات جاهز لآراء عملاء حقيقية</li>
+          <li>صفحة عن المتجر</li>
+          <li>قسم تقييمات جوه صفحة كل منتج</li>
+          <li>أسئلة شائعة موسّعة</li>
           <li>إعداد SEO أساسي</li>
-          <li>تحسينات على <b>موقع كتبي</b>: اللافتة المكررة على كل منتج، اسم المتجر ووصفه، صفحة تواصل، وسرعة صور المنتجات</li>
+          <li>تحسينات على <b>موقع كتبي</b>: اللافتة المكررة، اسم المتجر ووصفه، صفحة تواصل، سرعة الصور</li>
         </ul>
         <div class="supbox"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><p><b>7 أيام متابعة بعد التسليم</b> — تعديلات بسيطة على اللي اتعمل في المتجر.</p></div>
         <div class="giftbox">
@@ -426,8 +410,10 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
             <tr><th>صفحة منتج أساسية</th><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
             <tr><th>عدد المنتجات المدخلة</th><td class="p">10</td><td class="p">30</td><td class="p">30</td></tr>
             <tr><th>الشحن والدفع والصفحات والدومين</th><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
-            <tr><th>صفحة منتج بشكل المرجع (عدّاد وشريط شراء)</th><td>—</td><td class="y">✓</td><td class="y">✓</td></tr>
-            <tr><th>بانرات المنتجات</th><td>—</td><td>أول منتج</td><td>كل المنتجات</td></tr>
+            <tr><th>صفحة منتج بشكل المرجع</th><td>—</td><td class="y">✓</td><td class="y">✓</td></tr>
+            <tr><th>صفحة أسئلة شائعة (FAQ)</th><td>—</td><td class="y">✓</td><td class="y">✓</td></tr>
+            <tr><th>قسم تقييمات</th><td>—</td><td class="y">✓</td><td class="y">✓</td></tr>
+            <tr><th>صفحة عن المتجر</th><td>—</td><td>—</td><td class="y">✓</td></tr>
             <tr><th>باكدجات وصفحة هبوط</th><td>—</td><td>—</td><td class="y">✓</td></tr>
             <tr><th>تحسينات على موقع كتبي</th><td>—</td><td>—</td><td class="y">✓</td></tr>
             <tr><th>متابعة بعد التسليم</th><td class="p">3 أيام</td><td class="p">5 أيام</td><td class="p">7 أيام</td></tr>
@@ -515,7 +501,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
         <p class="sm">أي حاجة منها جاهزة عندك، ابعتها وأنا أبدأ فورًا.</p>
         <ul>
           <li><b>حساب إيزي أوردرز للمتجر الجديد</b><span>أو نفتحه مع بعض لو مش موجود.</span></li>
-          <li><b>صور المنتجات واللوجو</b><span>بأعلى جودة متاحة عندك، والبانرات بتتعمل منها.</span></li>
+          <li><b>صور المنتجات واللوجو</b><span>بأعلى جودة متاحة عندك.</span></li>
           <li><b>الأسعار والأوصاف</b><span>قائمة المنتجات اللي هتنزل وقت الإطلاق.</span></li>
           <li><b>شركة الشحن والمناطق وأسعارها</b><span>أو نختارها مع بعض.</span></li>
           <li><b>طريقة الدفع اللي هتستقبل بيها</b><span>عند الاستلام، إنستاباي، محافظ، أو أكتر من واحدة.</span></li>
@@ -544,7 +530,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
       <ul>
         <li>الأسعار لا تشمل اشتراك إيزي أوردرز ولا الدومين (غير الهدية) ولا أي تطبيق مدفوع.</li>
         <li>تحسينات موقع كتبي في الباقة التالتة بسيطة ومحدودة، ومش إعادة بناء للموقع ولا تغيير في شكله العام.</li>
-        <li>البانرات بتتعمل من صورك، ومفيش تصوير أو فيديو داخل الشغل.</li>
+        <li>الشغل على صور المنتجات اللي عندك زي ما هي — مفيش تصوير ولا تصميم صور للمنتجات داخل الشغل.</li>
         <li>المنتجات الزيادة عن الباقة: 20 جنيه للمنتج البسيط لو أنا اللي أضيفه، أو تضيفها إنت من لوحة التحكم مجانًا.</li>
         <li>تحديث الأسعار والمخزون وإضافة منتجات جديدة بعد التسليم من فريقك.</li>
         <li>آراء العملاء اللي بتتحط في المتجر لازم تكون حقيقية — مفيش آراء مصطنعة.</li>
