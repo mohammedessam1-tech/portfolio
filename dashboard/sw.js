@@ -1,6 +1,6 @@
 /* Activity Command Center - offline app shell */
-const CACHE = 'cc-c6a9213a0e';
-const ASSETS = ["./","index.html","app.js?v=c6a9213a0e","app.css?v=c6a9213a0e","data.json","manifest.webmanifest","fonts.css","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","icons/apple-touch-icon.png","fonts/cairo-23504.woff2","fonts/cairo-287.woff2","fonts/cairo-83517.woff2","fonts/space-grotesk-31619.woff2","fonts/space-grotesk-53585.woff2","fonts/space-grotesk-5483.woff2","fonts/space-mono-1573.woff2","fonts/space-mono-23415.woff2","fonts/space-mono-27345.woff2","fonts/space-mono-29246.woff2","fonts/space-mono-52517.woff2","fonts/space-mono-55086.woff2"];
+const CACHE = 'cc-e55f430fca';
+const ASSETS = ["./","index.html","app.js?v=e55f430fca","app.css?v=e55f430fca","data.json","manifest.webmanifest","fonts.css","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","icons/apple-touch-icon.png","fonts/cairo-23504.woff2","fonts/cairo-287.woff2","fonts/cairo-83517.woff2","fonts/space-grotesk-31619.woff2","fonts/space-grotesk-53585.woff2","fonts/space-grotesk-5483.woff2","fonts/space-mono-1573.woff2","fonts/space-mono-23415.woff2","fonts/space-mono-27345.woff2","fonts/space-mono-29246.woff2","fonts/space-mono-52517.woff2","fonts/space-mono-55086.woff2"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {
