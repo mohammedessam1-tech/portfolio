@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>عرض سعر · متجر جديد على إيزي أوردرز | Mohammed Essam</title>
-<meta name="description" content="عرض من محمد عصام: متجر إلكتروني جديد على إيزي أوردرز بثلاث باقات، بنفس أسلوب المتجر المرجعي.">
+<title>عرض سعر · متجر على إيزي أوردرز | Mohammed Essam</title>
+<meta name="description" content="عرض من محمد عصام لتجهيز متجر إلكتروني على إيزي أوردرز: ثلاث باقات، بنفس أسلوب المتجر المرجعي.">
 <meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
 <meta name="theme-color" content="#faf8f3">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_EG">
-<meta property="og:title" content="عرض سعر · متجر جديد على إيزي أوردرز">
-<meta property="og:description" content="ثلاث باقات لمتجر جديد على إيزي أوردرز، بأسلوب المرجع اللي بعتّه.">
+<meta property="og:title" content="عرض سعر · متجر على إيزي أوردرز">
+<meta property="og:description" content="ثلاث باقات لتجهيز متجر على إيزي أوردرز، بأسلوب المرجع اللي بعتّه.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -86,6 +86,22 @@ h1 em{font-style:normal;color:var(--green)}
 .refs .t span{display:block;font-weight:400;color:var(--mut);font-size:14px;margin-top:2px}
 .note{border-right:3px solid var(--green);background:var(--green-soft);border-radius:10px;padding:14px 16px;margin-top:18px;font-size:15px;color:var(--ink-2)}
 .note b{color:var(--ink)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.ab{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.ab h3{margin:0 0 10px;font-size:17px}
+.ab p{margin:0 0 10px;font-size:14.5px;color:var(--ink-2);line-height:1.7}
+.ab ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.ab li{position:relative;padding-right:20px;font-size:14.5px;color:var(--ink-2);line-height:1.6}
+.ab li::before{content:"";position:absolute;right:2px;top:8px;width:8px;height:8px;border-radius:2px;background:var(--green);opacity:.75}
+.ab li b{color:var(--ink)}
+.ab li a{color:var(--green);border-bottom:1px solid var(--green-line)}
+.stores{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.store{display:flex;flex-direction:column;gap:3px;background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:16px 16px 14px;box-shadow:var(--shadow);transition:border-color .25s,transform .25s var(--ease)}
+.store:hover{border-color:var(--green-line);transform:translateY(-2px)}
+.store .sk{font-size:11.5px;color:var(--mut);letter-spacing:.02em}
+.store b{font-size:16px}
+.store .su{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--green)}
+@media (max-width:820px){.about{grid-template-columns:1fr}.stores{grid-template-columns:1fr}}
 .pk-intro{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:18px}
 .disc{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:var(--gold);background:var(--gold-soft);border:1px solid var(--gold-line);border-radius:999px;padding:6px 13px}
 .pk{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px;align-items:stretch}
@@ -189,7 +205,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
   <div class="wrap">
     <a class="brand" href="https://mohammedessam.site/" target="_blank" rel="noopener">
       <img src="../../images/logo-web-growth-lockup.svg" alt="Mohammed Essam">
-      <span class="who"><b>محمد عصام</b>عرض سعر · متجر جديد</span>
+      <span class="who"><b>محمد عصام</b>عرض سعر · إيزي أوردرز</span>
     </a>
     <div class="spacer"></div>
     <a class="btn btn--wa" id="waTop" href="#" target="_blank" rel="noopener">
@@ -201,11 +217,11 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
 
 <header class="hero">
   <div class="wrap">
-    <h1>أهلًا بيك يا أستاذ <span class="nm">[اسم العميل]</span></h1>
-    <p class="lead">ده عرض المتجر الجديد على إيزي أوردرز: تلات باقات، وكل اللي في كل باقة مكتوب تحت بالتفصيل. لو أي حاجة مش واضحة، كلّمني على واتساب وأنا أرد عليك.</p>
+    <h1>أهلًا بيك يا أستاذ محمد حسين</h1>
+    <p class="lead">ده عرض تجهيز متجرك على إيزي أوردرز: تلات باقات، وكل اللي في كل باقة مكتوب تحت بالتفصيل. لو أي حاجة مش واضحة، كلّمني على واتساب وأنا أرد عليك.</p>
     <div class="cta">
       <a class="btn btn--wa" href="#packages">شوف الباقات</a>
-      <a class="btn btn--ghost" href="#reference">اللي في المرجع</a>
+      <a class="btn btn--ghost" href="#about">نبذة عني</a>
     </div>
 
     <div class="path rv">
@@ -220,18 +236,56 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
   </div>
 </header>
 
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="tag"><b>01</b> نبذة عني</span>
+      <h2>مين محمد عصام.</h2>
+      <p>بشتغل في المتاجر الإلكترونية من الأول للآخر: تجهيز المتجر، تخصيص الشكل، ترتيب المنتجات والأقسام، وضبط الشحن والدفع والدومين والإيميل. بشتغل على Shopify وEasy Orders، وShopify Partner.</p>
+    </div>
+    <div class="about">
+      <div class="ab rv">
+        <h3>اللي بعمله</h3>
+        <ul>
+          <li>تجهيز المتجر من الصفر على Shopify أو Easy Orders</li>
+          <li>تخصيص القالب والواجهة، وواجهة عربية سليمة</li>
+          <li>إدخال المنتجات وترتيب الأقسام والكولكشنز</li>
+          <li>ضبط الشحن والدفع والدومين والإيميل</li>
+          <li>SEO أساسي وربط واتساب</li>
+          <li>متابعة المتجر وتشغيله بعد التسليم</li>
+        </ul>
+      </div>
+      <div class="ab rv">
+        <h3>أدوات من تطويري</h3>
+        <p>بعمل أدوات بشتغل بيها مع المتاجر، مش بس متاجر لعملاء:</p>
+        <ul>
+          <li><b>دفاترك</b> — نظام عربي لإدارة أوردرات المتجر والمخزون والعملاء. <a href="https://dafaterak.online" target="_blank" rel="noopener">dafaterak.online</a></li>
+          <li><b>حوّلي</b> — تأكيد تحويلات إنستاباي والمحافظ على المتجر من غير عمولة. <a href="https://www.hawwelly.site/" target="_blank" rel="noopener">hawwelly.site</a></li>
+          <li><b>أوردرك</b> — تنبيه على تليجرام مع كل أوردر جديد.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="stores">
+      <a class="store rv" href="https://cindar-eg.com/" target="_blank" rel="noopener"><span class="sk">متجر ملابس</span><b>Cindar</b><span class="su">cindar-eg.com</span></a>
+      <a class="store rv" href="https://www.technostore-egy.com/" target="_blank" rel="noopener"><span class="sk">متجر إلكترونيات</span><b>Techno Store</b><span class="su">technostore-egy.com</span></a>
+      <a class="store rv" href="https://arlofurniture.co" target="_blank" rel="noopener"><span class="sk">متجر أثاث</span><b>Arlo Furniture</b><span class="su">arlofurniture.co</span></a>
+    </div>
+    <div class="note rv"><b>وبشتغل لوحدي:</b> المتجر بيتعمل بإيدي من الأول للآخر، ومفيش وسيط بيني وبينك.</div>
+  </div>
+</section>
+
 <section class="sec" id="understand">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="tag"><b>01</b> اللي فهمته من كلامك</span>
-      <h2>متجر جديد، منفصل عن اللي شغّال.</h2>
-      <p>مش تعديل على المتجر الحالي ولا استبدال ليه. متجر تاني بفكرته، والشكل بتاعه ماشي على المرجع اللي بعتّه.</p>
+      <span class="tag"><b>02</b> اللي فهمته من كلامك</span>
+      <h2>متجر مبني صح، وشكله زي المرجع.</h2>
+      <p>عايز متجر شغال على إيزي أوردرز، صفحاته مرتبة وكل حاجة فيه متظبطة من الأول، وبالشكل اللي بعتّه كمرجع.</p>
     </div>
     <div class="cards3">
       <div class="card rv">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg></div>
-        <h3>متجر جديد لوحده</h3>
-        <p>متجر مستقل على إيزي أوردرز، باسمه وصفحاته وإعداداته. المتجر الحالي بيكمل شغله عادي.</p>
+        <h3>متجر متظبط</h3>
+        <p>متجر على إيزي أوردرز باسمه وصفحاته وإعداداته، ومختبَر قبل أول أوردر.</p>
       </div>
       <div class="card rv">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v10H4zM8 19h8"/></svg></div>
@@ -240,8 +294,8 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
       </div>
       <div class="card rv">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 7 9 18l-5-5"/></svg></div>
-        <h3>والحالي ليه نصيب</h3>
-        <p>في الباقة التالتة تحسينات بسيطة على المتجر الحالي كمان، من غير ما نلمس شغله أو نعيد بناءه.</p>
+        <h3>ومتجرك الحالي بيكمل</h3>
+        <p>وفي الباقة التالتة تحسينات بسيطة على متجرك الحالي كمان، من غير ما نلمس شغله ولا نعيد بناءه.</p>
       </div>
     </div>
   </div>
@@ -250,7 +304,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
 <section class="sec" id="reference">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="tag"><b>02</b> المرجع</span>
+      <span class="tag"><b>03</b> المرجع</span>
       <h2>كل اللي في المرجع ده على نفس المنصة.</h2>
       <p>فتحت المتجرين وقارنت. المرجع مبني على إيزي أوردرز زي متجرك، يعني اللي شايفه فيه نقدر نعمله — مش محتاجين نغيّر منصة ولا ندفع لموقع تاني.</p>
     </div>
@@ -268,7 +322,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
 <section class="sec" id="packages">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="tag"><b>03</b> الباقات</span>
+      <span class="tag"><b>04</b> الباقات</span>
       <h2>تلات باقات، كل واحدة أعلى من اللي قبلها.</h2>
       <p>كل باقة فيها شغل أكبر من اللي قبلها، مش نفس الحاجات بسعر مختلف.</p>
     </div>
@@ -283,7 +337,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
         <p class="sub">متجر جديد شغال، من أول يوم.</p>
         <div class="price"><span class="was">2,500</span><span class="now">1,500</span><span class="cur">جنيه</span></div>
         <ul>
-          <li>إنشاء المتجر على إيزي أوردرز باسمه</li>
+          <li>تجهيز المتجر على إيزي أوردرز باسمك</li>
           <li>الرئيسية: بانر، أقسام، وشبكة منتجات</li>
           <li>صفحة منتج: صور، سعر، وصف، وزرار شراء</li>
           <li>إدخال <b>10 منتجات</b>: صور، أسعار، ووصف</li>
@@ -357,7 +411,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
 <section class="sec" id="compare">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="tag"><b>04</b> المقارنة</span>
+      <span class="tag"><b>05</b> المقارنة</span>
       <h2>الفرق بين التلاتة في سطر واحد.</h2>
     </div>
     <p class="tblhint">جدول المقارنة بيتحرك يمين وشمال، وعمود البنود ثابت.</p>
@@ -388,7 +442,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
 <section class="sec" id="gifts">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="tag"><b>05</b> الهدايا</span>
+      <span class="tag"><b>06</b> الهدايا</span>
       <h2>أدوات من عندي، وأول فترة مجانية.</h2>
       <p>دي أدوات أنا اللي عاملها وبستخدمها مع متاجر تانية. مش اشتراك مدى الحياة — فترة تجربها بيه، وبعد كده تكمّل لو عجبتك أو تسيبها.</p>
     </div>
@@ -418,7 +472,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
 <section class="sec" id="payment">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="tag"><b>06</b> الدفع والتكاليف</span>
+      <span class="tag"><b>07</b> الدفع والتكاليف</span>
       <h2>دفعتين، وتكاليف المنصة على حسابك.</h2>
     </div>
     <div class="pay">
@@ -440,7 +494,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
 <section class="sec" id="questions">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="tag"><b>07</b> قبل ما نبدأ</span>
+      <span class="tag"><b>08</b> قبل ما نبدأ</span>
       <h2>اللي محتاجه منك، وحاجات محتاج أعرفها.</h2>
     </div>
     <div class="two">
@@ -459,7 +513,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
         <h3>حاجات محتاج أعرفها</h3>
         <p class="sm">إجابتهم بتغيّر شكل الشغل، مش بس السعر.</p>
         <ul>
-          <li><b>المتجر الجديد هيبيع إيه؟</b><span>نفس نوع منتجات المرجع، ولا حاجة تانية؟ عدد المنتجات وقت الإطلاق كام تقريبًا؟</span></li>
+          <li><b>متجرك هيبيع إيه؟</b><span>نفس نوع منتجات المرجع، ولا حاجة تانية؟ عدد المنتجات وقت الإطلاق كام تقريبًا؟</span></li>
           <li><b>فيه اسم للمتجر الجديد؟</b><span>لو لسه، بنختار اسم مع بعض قبل ما نسجّل الدومين.</span></li>
           <li><b>الأرقام اللي في الداشبورد</b><span>11.54% تحويل و12% سلة متروكة — من أي فترة؟ عشان أقرأها صح.</span></li>
         </ul>
@@ -471,14 +525,13 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
 <section class="sec" id="terms">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="tag"><b>08</b> الشروط</span>
+      <span class="tag"><b>09</b> الشروط</span>
       <h2>نقط مهمة قبل ما نبدأ.</h2>
     </div>
     <div class="terms rv">
       <ul>
         <li>الأسعار لا تشمل اشتراك إيزي أوردرز ولا الدومين (غير الهدية) ولا أي تطبيق مدفوع.</li>
-        <li>المتجر الجديد منفصل عن المتجر الحالي: اسم مختلف، صفحات مختلفة، وإعدادات لوحدها.</li>
-        <li>التحسينات على المتجر الحالي بسيطة ومحدودة، مش إعادة بناء ولا تغيير في شكله العام.</li>
+        <li>تحسينات المتجر الحالي في الباقة التالتة بسيطة ومحدودة، ومش إعادة بناء ولا تغيير في شكله العام.</li>
         <li>البانرات بتتعمل من صورك، ومفيش تصوير أو فيديو داخل الشغل.</li>
         <li>المنتجات الزيادة عن الباقة: 20 جنيه للمنتج البسيط لو أنا اللي أضيفه، أو تضيفها إنت من لوحة التحكم مجانًا.</li>
         <li>تحديث الأسعار والمخزون وإضافة منتجات جديدة بعد التسليم من فريقك.</li>
@@ -495,7 +548,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
   <div class="cta-end rv">
     <h2>قولي على الباقة اللي اخترتها.</h2>
     <p>وأنا أبعتلك الخطوات وأول حاجة محتاجها منك. ولو فيه أي نقطة مش واضحة، اسألني قبل ما تقرر.</p>
-    <a class="btn btn--wa js-wa" data-msg="أهلاً محمد، شفت عرض المتجر الجديد على إيزي أوردرز وعايز نبدأ." href="#" target="_blank" rel="noopener">
+    <a class="btn btn--wa js-wa" data-msg="أهلاً محمد، شفت عرض المتجر على إيزي أوردرز وعايز نبدأ." href="#" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.6-.7c.1-.1.1-.3 0-.5l-.7-1.7c-.1-.3-.3-.3-.5-.3h-.5c-.2 0-.5.1-.7.4-.3.3-.9 1-.9 2.3 0 1.3.9 2.6 1.1 2.8.1.2 1.8 2.9 4.5 3.9 2.2.8 2.7.7 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.1-.4-.2Z"/></svg>
       كلمني على واتساب
     </a>
@@ -513,7 +566,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
 
 <div class="mobar">
   <div class="from">الباقات من<b>1,500 ج</b></div>
-  <a class="btn btn--wa js-wa" data-msg="أهلاً محمد، شفت عرض المتجر الجديد على إيزي أوردرز وعايز أعرف أكتر." href="#" target="_blank" rel="noopener">كلّمني واتساب</a>
+  <a class="btn btn--wa js-wa" data-msg="أهلاً محمد، شفت عرض المتجر على إيزي أوردرز وعايز أعرف أكتر." href="#" target="_blank" rel="noopener">كلّمني واتساب</a>
 </div>
 
 <script>
@@ -521,16 +574,16 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
   var WA = '201018923563';
   function link(msg){ return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg); }
 
-  document.getElementById('waTop').href = link('أهلاً محمد، شفت عرض المتجر الجديد على إيزي أوردرز وعايز أعرف أكتر.');
+  document.getElementById('waTop').href = link('أهلاً محمد، شفت عرض المتجر على إيزي أوردرز وعايز أعرف أكتر.');
 
   document.querySelectorAll('.js-pick').forEach(function(a){
-    a.href = link('أهلاً محمد، عايز أعرف أكتر عن باقة ' + a.dataset.pkg + ' (' + a.dataset.price + ' جنيه) في عرض المتجر الجديد.');
+    a.href = link('أهلاً محمد، عايز أعرف أكتر عن باقة ' + a.dataset.pkg + ' (' + a.dataset.price + ' جنيه) في عرض المتجر على إيزي أوردرز.');
     a.target = '_blank';
     a.rel = 'noopener';
   });
 
   document.querySelectorAll('.js-wa').forEach(function(a){
-    a.href = link(a.dataset.msg || 'أهلاً محمد، شفت عرض المتجر الجديد على إيزي أوردرز.');
+    a.href = link(a.dataset.msg || 'أهلاً محمد، شفت عرض المتجر على إيزي أوردرز.');
   });
 
   var els = document.querySelectorAll('.rv');
