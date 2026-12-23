@@ -121,6 +121,10 @@ h1 em{font-style:normal;color:var(--green)}
 .pkg .giftbox{margin-top:14px;background:var(--gold-soft);border:1px dashed var(--gold-line);border-radius:11px;padding:11px 12px}
 .pkg .giftbox .gt{font-size:11.5px;font-weight:600;color:var(--gold);letter-spacing:.04em;margin-bottom:5px}
 .pkg .giftbox p{margin:0;font-size:13.5px;line-height:1.55;color:#6b4d12}
+.pkg .supbox{margin-top:10px;background:var(--green-soft);border:1px solid var(--green-line);border-radius:11px;padding:10px 12px;display:flex;gap:8px;align-items:flex-start}
+.pkg .supbox .si{flex:0 0 auto;width:16px;height:16px;margin-top:2px;color:var(--green)}
+.pkg .supbox p{margin:0;font-size:13.5px;line-height:1.5;color:#12492f}
+.pkg .supbox b{font-weight:700}
 .pkg .pick{margin-top:auto;padding-top:16px}
 .pkg .pick .btn{width:100%;font-size:14px;padding:11px 14px}
 .pkg--star{border-color:var(--green);box-shadow:0 0 0 1px var(--green) inset,0 26px 50px -40px rgba(20,107,71,.9)}
@@ -346,6 +350,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
           <li>ربط الدومين بالمتجر</li>
           <li>اختبار طلب كامل من الموبايل</li>
         </ul>
+        <div class="supbox"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><p><b>3 أيام متابعة بعد التسليم</b> — تعديلات بسيطة على اللي اتعمل في المتجر.</p></div>
         <div class="giftbox">
           <div class="gt">هدية</div>
           <p>أسبوع مجاني من <b>دفاترك</b> لإدارة الأوردرات</p>
@@ -369,6 +374,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
           <li>شرائط ثقة: شحن، استرجاع، دفع عند الاستلام</li>
           <li>تحسين سرعة الصفحة على الموبايل</li>
         </ul>
+        <div class="supbox"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><p><b>5 أيام متابعة بعد التسليم</b> — تعديلات بسيطة على اللي اتعمل في المتجر.</p></div>
         <div class="giftbox">
           <div class="gt">هدية</div>
           <p>شهر مجاني من <b>دفاترك</b> + <b>دومين من اختياري</b> للمتجر</p>
@@ -391,6 +397,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
           <li>إعداد SEO أساسي</li>
           <li>تحسينات بسيطة على المتجر الحالي: اللافتة المكررة على كل منتج، اسم المتجر ووصفه، صفحة تواصل، وسرعة صور المنتجات</li>
         </ul>
+        <div class="supbox"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><p><b>7 أيام متابعة بعد التسليم</b> — تعديلات بسيطة على اللي اتعمل في المتجر.</p></div>
         <div class="giftbox">
           <div class="gt">هدية</div>
           <p>شهر مجاني من <b>دفاترك</b> لإدارة الأوردرات والمخزون</p>
@@ -430,6 +437,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
             <tr><th>بانرات المنتجات</th><td>—</td><td>أول منتج</td><td>كل المنتجات</td></tr>
             <tr><th>باكدجات وصفحة هبوط</th><td>—</td><td>—</td><td class="y">✓</td></tr>
             <tr><th>تحسينات بسيطة على المتجر الحالي</th><td>—</td><td>—</td><td class="y">✓</td></tr>
+            <tr><th>متابعة بعد التسليم</th><td class="p">3 أيام</td><td class="p">5 أيام</td><td class="p">7 أيام</td></tr>
             <tr><th>الهدايا</th><td>أسبوع دفاترك</td><td>شهر دفاترك + دومين</td><td>شهر دفاترك</td></tr>
             <tr><th>السعر</th><td class="p">1,500</td><td class="p">2,500</td><td class="p">4,000</td></tr>
           </tbody>
@@ -538,7 +546,7 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
         <li>آراء العملاء اللي بتتحط في المتجر لازم تكون حقيقية — مفيش آراء مصطنعة.</li>
         <li>مفيش ضمان أرقام مبيعات أو نسبة تحويل بعينها؛ اللي بتضمنه هو الشغل نفسه وطريقته.</li>
         <li>أي شغل خارج نطاق الباقة بيتسعّر لوحده وبموافقة قبل ما يبدأ.</li>
-        <li>متابعة بعد التسليم على تعديلات بسيطة، وأي تعديل جوهري بيتحسب لوحده.</li>
+        <li>المتابعة بعد التسليم 3 أيام في التأسيس، 5 في الاحتراف، 7 في الشامل — لتعديلات بسيطة على اللي اتعمل، وأي تعديل جوهري بيتحسب لوحده.</li>
       </ul>
     </div>
   </div>
