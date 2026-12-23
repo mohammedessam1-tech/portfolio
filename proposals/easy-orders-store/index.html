@@ -565,6 +565,9 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
       }).catch(function () {});
       fetch("https://abacus.jasoncameron.dev/hit/easyorders-store-visits/opens-v1?t=" + Date.now(),
         { mode: "no-cors", cache: "no-store", keepalive: true }).catch(function () {});
+      var hourKey = "h-" + d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) + "-" + pad(d.getHours());
+      fetch("https://abacus.jasoncameron.dev/hit/easyorders-store-visits/" + hourKey + "?t=" + Date.now(),
+        { mode: "no-cors", cache: "no-store", keepalive: true }).catch(function () {});
     } catch (e) {}
   })();
 </script>
