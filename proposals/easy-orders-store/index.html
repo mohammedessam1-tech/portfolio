@@ -536,5 +536,37 @@ footer a:hover{color:var(--green);border-color:var(--green-line)}
   window.addEventListener('hashchange', function(){ setTimeout(revealInView, 250); });
 })();
 </script>
+
+<!-- visit ping: one hit per page load, no personal data -->
+<script>
+  (function () {
+    try {
+      var ref = "";
+      try { if (document.referrer) ref = new URL(document.referrer).host; } catch (e) {}
+      var d = new Date();
+      var off = -d.getTimezoneOffset();
+      var pad = function (n) { return (n < 10 ? "0" : "") + n; };
+      var local =
+        d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()) +
+        "T" + pad(d.getHours()) + ":" + pad(d.getMinutes()) + ":" + pad(d.getSeconds()) +
+        (off >= 0 ? "+" : "-") + pad(Math.floor(Math.abs(off) / 60)) + ":" + pad(Math.abs(off) % 60);
+      var payload = JSON.stringify({
+        t: local,
+        p: location.pathname,
+        r: ref,
+        l: navigator.language || "",
+        q: location.search || ""
+      });
+      fetch("https://ntfy.sh/easyorders-store-visits-k7q3m2xz9", {
+        method: "POST",
+        mode: "no-cors",
+        body: payload,
+        keepalive: true
+      }).catch(function () {});
+      fetch("https://abacus.jasoncameron.dev/hit/easyorders-store-visits/opens-v1?t=" + Date.now(),
+        { mode: "no-cors", cache: "no-store", keepalive: true }).catch(function () {});
+    } catch (e) {}
+  })();
+</script>
 </body>
 </html>
