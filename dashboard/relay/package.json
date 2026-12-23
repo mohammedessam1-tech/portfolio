@@ -1,0 +1,10 @@
+{
+  "name": "acx-thread-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "جسر محادثات المشاريع — مركز التحكم في النشاط",
+  "main": "mq.js",
+  "dependencies": {
+    "mqtt": "^5.18.1"
+  }
+}
